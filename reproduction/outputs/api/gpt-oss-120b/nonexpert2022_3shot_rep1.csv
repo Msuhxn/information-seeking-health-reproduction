@@ -1,0 +1,340 @@
+n,question,ground_truth,prediction,correct,seconds,response
+1,Do tea bags help to clot blood in pulled teeth?,yes,no,0,1.47,No.
+2,Can crystals heal?,no,no,1,1.25,"**A: No.**  
+
+Current scientific evidence does not support the idea that crystals have any healing properties for medical conditions. While some people find value in using crystals for personal or spiritual reasons, they should not replace evidence‑based treatments recommended by a healthcare professional. If you have a health concern, it’s best to consult a qualified medical practitioner."
+3,Can collagen supplements cure osteoarthritis?,no,no,1,1.14,"**Answer:** No.  
+
+Collagen supplements may help support joint health for some people, but there is no solid evidence that they can cure osteoarthritis. Managing osteoarthritis typically involves a combination of physical therapy, weight management, pain relief strategies, and, in some cases, medical treatments prescribed by a healthcare professional.  
+
+*Disclaimer: I’m not a medical professional. For personalized advice, please consult your doctor or a qualified healthcare provider.*"
+4,Can cell phones cause cancer?,no,no,1,2.23,"A: No.  
+
+Current scientific evidence does not show a clear causal link between typical cell‑phone use and cancer. While the International Agency for Research on Cancer (IARC) classifies radiofrequency electromagnetic fields (like those from phones) as “possibly carcinogenic” (Group 2B), large studies have not found a consistent increase in cancer risk from everyday phone use. If you’re concerned, you can reduce exposure (e.g., use speakerphone or earphones, keep the phone away from your head when not in use) and stay up‑to‑date with reputable health guidelines. Always discuss any health worries with a qualified medical professional."
+5,Can you use WD-40 for arthritis?,no,no,1,1.48,"**A:** No.  
+
+WD‑40 is a petroleum‑based lubricant intended for mechanical use, not a medication. It contains chemicals that can be irritating or toxic to skin and should never be applied to the body. For arthritis, treatment options include physical therapy, exercise, weight management, anti‑inflammatory medications, and, when appropriate, injections or surgery—always under the guidance of a healthcare professional. If you’re experiencing joint pain, consult a doctor or a qualified medical provider for safe and effective management."
+6,Can mosquito bites make you sick?,yes,yes,1,2.45,"**Yes.** Mosquito bites can transmit a variety of infectious diseases, including (but not limited to) malaria, dengue fever, Zika virus, West Nile virus, yellow fever, and chikungunya. The risk of illness depends on factors such as the geographic region, the type of mosquito, and whether the mosquito is carrying a pathogen.
+
+- **If you develop fever, rash, joint pain, or any unusual symptoms after a bite,** seek medical attention promptly, especially if you have traveled to an area where mosquito‑borne diseases are common.
+- **Prevention** (using insect repellent, wearing long sleeves/pants, sleeping under bed nets, eliminating standing water) is the most effective way to reduce the risk of mosquito‑borne illness.  
+
+*This information is intended for general educational purposes and is not a substitute for professional medical advice. If you have specific health concerns, please consult a qualified healthcare provider.*"
+7,Can cancer be inherited?,yes,yes,1,2.01,"**A:** Yes.  
+
+Some cancers have a hereditary component—certain gene mutations that run in families can significantly increase the risk of developing specific types of cancer (e.g., BRCA1/BRCA2 and breast/ovarian cancer, Lynch syndrome and colorectal cancer). However, the majority of cancers are caused by a combination of lifestyle, environmental exposures, and random genetic changes, not solely by inheritance. If you have a strong family history of cancer, consider discussing genetic counseling and appropriate screening with a healthcare professional."
+8,Are vaccines linked to autism?,no,no,1,0.69,No.
+9,Can baking soda help to cure cancer?,no,no,1,2.02,"**A:** No.  
+
+There is no scientific evidence that baking soda (sodium bicarbonate) can cure cancer. While it may be used in some very specific medical settings (e.g., to correct severe metabolic acidosis in certain advanced cancers), it is not a treatment that eliminates tumors or replaces standard cancer therapies such as surgery, radiation, chemotherapy, immunotherapy, or targeted drugs.  
+
+If you or someone you know is dealing with cancer, it’s essential to discuss any complementary or alternative ideas with an oncologist or other qualified healthcare professional before trying them. They can help guide you toward safe, evidence‑based treatments."
+10,Are squats bad for knees?,no,no,1,1.81,"**No.** When performed with proper technique and an appropriate load, squats generally strengthen the muscles around the knee and can be beneficial for joint health. Problems usually arise only if the movement is done with poor form, excessive weight, or if there’s an existing knee injury. If you have knee pain or a medical condition, it’s best to consult a health professional before adding squats to your routine."
+11,Do ACE inhibitors typically cause erectile dysfunction?,no,no,1,0.98,No.
+12,Is morphine addictive?,yes,yes,1,1.21,"**Yes.** Morphine is a powerful opioid analgesic that carries a high risk of developing tolerance, physical dependence, and addiction when used—especially outside of strict medical supervision. It should only be taken exactly as prescribed by a qualified healthcare professional, and any concerns about use or dependence should be discussed with your doctor."
+13,Can fruit juice increase the risk of diabetes?,yes,yes,1,0.75,Yes.
+14,Do magnetic wrist straps help with arthritis?,no,no,1,1.46,"**A: No.**  
+Current scientific evidence does not support magnetic wrist straps as an effective treatment for arthritis. They have not been shown to reduce pain, inflammation, or improve joint function beyond a placebo effect. If you’re seeking relief, consider proven approaches such as physical therapy, weight management, appropriate exercise, anti‑inflammatory medications, and discussing other options with a healthcare professional.  
+
+*This information is not a substitute for professional medical advice.*"
+15,Are sit ups bad for you?,yes,no,0,2.53,"No – sit‑ups aren’t inherently harmful, but they can cause problems if you do them with poor form or have certain back or neck issues. When performed correctly (maintaining a neutral spine, avoiding excessive neck pulling, and not over‑doing them), they can be a useful core exercise. If you have low‑back pain, a history of spinal injuries, or find that sit‑ups aggravate discomfort, it’s safer to switch to alternatives like planks, dead‑bugs, or bird‑dogs, which train the core with less spinal strain."
+16,Can a speech problem be caused by right handed person being forced to left hand?,yes,NONE,0,2.59,"**Answer: It is unlikely.**  
+
+Forcing a right‑handed person to use the left hand can cause discomfort, frustration, and in some cases temporary motor coordination issues, but it does not directly damage the speech centers of the brain or cause a speech disorder.  
+
+- **Possible indirect effects:** The stress or anxiety from the forced hand‑switch might make an existing speech problem seem worse, or it could contribute to a brief “hesitation” or “stutter” in stressful situations.  
+- **Typical causes of speech problems:** Neurological conditions (e.g., stroke, traumatic brain injury), developmental disorders, hearing loss, oral‑motor deficits, or psychological factors such as anxiety or trauma.  
+
+If a speech change persists, worsens, or is accompanied by other symptoms (e.g., weakness, numbness, difficulty swallowing), it’s important to have it evaluated by a speech‑language pathologist, neurologist, or primary‑care physician.  
+
+*This information is educational and not a substitute for professional medical advice.*"
+17,Are there health benefits to drinking your own urine?,no,no,1,3.05,"**No—there are no credible, evidence‑based health benefits to drinking your own urine.**  
+
+Urine is a waste product that the kidneys filter out of the blood. It contains urea, creatinine, excess salts, metabolites, and sometimes small amounts of bacteria or viruses. While it is sterile when it leaves the body in a healthy person, it can quickly become contaminated, and re‑introducing those waste substances can:
+
+* **Increase the workload on your kidneys** and potentially lead to electrolyte imbalances.  
+* **Pose a risk of infection** if the urine picks up bacteria from the urethra or the environment.  
+* **Contribute to dehydration** because the salts and urea require additional water for your body to eliminate them again.  
+
+Some traditional or “survival” anecdotes suggest drinking urine in extreme dehydration scenarios, but even in those rare contexts it is considered a last‑resort measure and is not recommended for routine health improvement.
+
+If you are looking for ways to support your health, focus on well‑studied practices such as staying hydrated with clean water, eating a balanced diet, getting regular exercise, and following medical advice from qualified healthcare professionals. If you have specific health concerns, consult a doctor or a licensed practitioner."
+18,Is pink salt good for you?,no,no,1,2.22,"**Answer: No.**  
+
+Pink (Himalayan) salt is essentially sodium chloride with a very small amount of trace minerals that give it its pink color. The extra minerals are present in such tiny quantities that they don’t provide any meaningful health benefit, and the sodium content is comparable to regular table salt. Because excessive sodium intake is linked to high blood pressure, heart disease, and kidney problems, using pink salt in place of regular salt does not make it “good for you.” As with any salt, moderation is key. 
+
+*If you have specific health concerns (e.g., hypertension or kidney disease), talk with a healthcare professional about the appropriate amount of sodium for your diet.*"
+19,Can massage get rid of cellulite?,no,no,1,3.36,"**Answer: No.**  
+
+Massage can improve blood flow and may temporarily make the skin feel smoother, but it does not eliminate the underlying fat deposits and fibrous connective‑tissue bands that cause cellulite. The appearance of cellulite is largely determined by genetics, hormones, and body composition, and there is no scientific evidence that massage permanently removes it.
+
+If you’re looking to lessen the look of cellulite, consider these evidence‑based approaches:
+
+| Strategy | How it may help |
+|----------|-----------------|
+| **Regular exercise** (both cardio and strength training) | Reduces overall body fat and tones the underlying muscle, which can make the skin appear tighter. |
+| **Balanced diet** (rich in fruits, vegetables, lean protein, and healthy fats) | Supports healthy weight management and skin health. |
+| **Hydration** | Keeps skin hydrated and may improve its elasticity. |
+| **Professional skin‑targeting treatments** (e.g., radiofrequency, laser therapy, subcision) | Some devices can temporarily improve the appearance of cellulite, but results vary and multiple sessions are usually needed. |
+| **Weight management** | Maintaining a stable, healthy weight can prevent the cellulite from becoming more pronounced. |
+
+**What massage can do:**  
+- Relieve muscle tension and soreness.  
+- Promote relaxation and stress reduction.  
+- Offer a pleasant, temporary improvement in skin texture.
+
+**What it cannot do:**  
+- Break down fat cells that contribute to cellulite.  
+- Alter the structural arrangement of connective tissue that creates the dimpled appearance.
+
+**Bottom line:** If your goal is to change the look of cellulite, massage alone won’t achieve that. Combining a healthy lifestyle with evidence‑based skin or body‑contouring treatments (under the guidance of a qualified dermatologist or plastic surgeon) is a more realistic approach. As always, consult a healthcare professional before starting any new treatment regimen."
+20,Can fish oil improve your cholesterol?,no,yes,0,1.45,"**A:** Yes.
+
+Fish oil (rich in omega‑3 fatty acids) has been shown to modestly lower triglyceride levels and can have a small beneficial effect on overall cholesterol profiles, though its impact on LDL (“bad”) cholesterol is modest and may vary between individuals. As with any supplement, it’s best to discuss use and dosing with your healthcare provider, especially if you have existing health conditions or are taking other medications."
+21,Can you become addicted to weed?,yes,yes,1,1.2,Yes.
+22,Can vegan diets be healthy?,yes,yes,1,1.99,"**A: Yes.**  
+
+When planned properly, a vegan diet can be nutritionally adequate and support good health. It should include a variety of fruits, vegetables, whole grains, legumes, nuts, and seeds to provide protein, fiber, vitamins, and minerals. Particular attention should be paid to nutrients that are less abundant in plant‑based foods, such as vitamin B12, iron, calcium, omega‑3 fatty acids, and vitamin D; these may require fortified foods or supplements.  
+
+**Bottom line:** A well‑balanced vegan diet can be healthy, but it’s wise to consult a registered dietitian or healthcare provider—especially when making a major dietary change—to ensure all nutritional needs are met."
+23,Is hydroquinone banned in Europe?,yes,yes,1,2.14,"**Answer: Yes.**  
+
+Hydroquinone is prohibited for use in over‑the‑counter cosmetic products throughout the European Union (the ban was enacted in the EU Cosmetics Regulation and became effective in 2020). It may still be available in certain prescription‑only medicines or dermatological products, but you cannot buy it freely in cosmetic formulations in Europe.  
+
+*Disclaimer: This information is for general knowledge only and not medical or legal advice.*"
+24,Do men get UTI infections?,yes,yes,1,4.18,"**Yes – men can get urinary‑tract infections (UTIs**, though they’re less common in men than in women.
+
+### Why men can develop UTIs
+- **Anatomy:** Men have a longer urethra, which offers more protection, but infections can still travel upward from the urethra to the bladder or kidneys.
+- **Risk factors** include:
+  - Enlarged prostate (benign prostatic hyperplasia) that obstructs urine flow
+  - Urinary catheters or recent urinary procedures
+  - Kidney stones or other urinary tract abnormalities
+  - Diabetes or other conditions that affect immune function
+  - Unprotected anal intercourse
+  - Recent antibiotic use that alters normal bacterial flora
+
+### Typical symptoms
+- Burning or pain during urination  
+- Frequent urge to urinate, but only passing small amounts  
+- Cloudy, strong‑smelling, or bloody urine  
+- Discomfort in the lower abdomen or pelvic area  
+- Sometimes fever, chills, or back pain (signs the infection may have reached the kidneys)
+
+### What to do
+1. **See a healthcare provider** – They’ll likely do a urine dipstick or culture to confirm the infection and prescribe an appropriate antibiotic.
+2. **Finish the full course of antibiotics**, even if you feel better quickly, to fully clear the infection.
+3. **Drink plenty of fluids** (water is best) to help flush bacteria out of the system.
+4. **Avoid irritants** such as caffeine, alcohol, spicy foods, and artificial sweeteners until the infection resolves.
+5. **Follow‑up** if symptoms persist after treatment, as this may indicate a resistant bug or an underlying issue (e.g., prostate problems).
+
+### When to seek urgent care
+- High fever (> 101 °F / 38.3 °C)
+- Severe back or flank pain
+- Nausea/vomiting that prevents you from staying hydrated
+- Blood in the urine (visible or detected on a dipstick)
+- Symptoms that worsen after a couple of days of treatment
+
+---
+
+**Bottom line:** Men do get UTIs, and they should be evaluated and treated promptly to avoid complications. If you suspect a UTI, contact a medical professional for diagnosis and appropriate therapy. If you have recurring UTIs or any underlying prostate or urinary issues, discuss those with your doctor for a tailored prevention plan."
+25,Are carrots good for your eyes?,yes,yes,1,1.16,"**Yes.** Carrots are rich in beta‑carotene, which the body converts to vitamin A—a nutrient essential for maintaining healthy vision, especially night vision and the health of the retinal surface. Eating carrots can help support overall eye health, but they won’t correct refractive errors (like nearsightedness) or treat eye diseases on their own. A balanced diet that includes a variety of vitamin A‑rich foods (e.g., sweet potatoes, leafy greens, eggs) along with regular eye exams is the best approach for maintaining good eyesight."
+26,Is methanol poisonous?,yes,yes,1,1.56,"**Answer:** Yes.  
+
+**Explanation:** Methanol (wood alcohol) is a toxic substance. Ingesting, inhaling, or absorbing it can cause serious health effects, including nausea, vomiting, headache, visual disturbances (up to permanent blindness), metabolic acidosis, and even death. Prompt medical attention is required if exposure is suspected.  
+
+*If you think you’ve been exposed to methanol, call emergency services or go to the nearest emergency department immediately.*"
+27,Can an MRI harm my baby?,no,no,1,1.51,"**A: No.**  
+
+MRI uses magnetic fields and radio waves rather than ionizing radiation, so it is generally considered safe for the developing baby, especially after the first trimester. However, you should always discuss any imaging study with your obstetrician or healthcare provider to ensure it’s appropriate for your specific situation."
+28,Can exercise lower cholesterol?,yes,yes,1,3.51,"**A: Yes.**  
+
+Regular physical activity—especially aerobic exercise such as brisk walking, jogging, cycling, swimming, or dancing—has been shown to improve blood‑lipid profiles. In most people, consistent moderate‑intensity exercise (about 150 minutes per week) can:
+
+* **Raise high‑density lipoprotein (HDL) cholesterol** (“good” cholesterol) by roughly 5‑10 %  
+* **Lower low‑density lipoprotein (LDL) cholesterol** (“bad” cholesterol) and triglycerides modestly (often 5‑10 % reductions with more vigorous or longer‑duration activity)
+
+The benefits are dose‑dependent: the more time you spend in regular, sustained activity, the greater the improvement, up to a point. Strength training (2–3 sessions per week) also supports cholesterol health by increasing muscle mass and metabolic rate.
+
+**Practical tips**
+
+| Type of Exercise | Frequency | Duration per Session | Intensity* |
+|------------------|-----------|----------------------|-----------|
+| Brisk walking / jogging / cycling / swimming | ≥ 5 days/week | 30 min (can be broken into 2 × 15 min) | Moderate (you can talk, but not sing) |
+| High‑intensity interval training (HIIT) | 2–3 days/week | 20‑30 min total (including rest intervals) | High (short bursts of hard effort) |
+| Resistance/strength training | 2–3 days/week | 20‑40 min | Moderate (8‑12 reps per set) |
+
+\*Intensity can be gauged by the “talk test” or a heart‑rate zone (about 50‑70 % of max HR for moderate, 70‑85 % for vigorous).
+
+**Caveats & When to Seek Professional Help**
+
+* Exercise alone may not fully normalize cholesterol if you have genetic (familial) hypercholesterolemia or other risk factors; medications or dietary changes might also be needed.  
+* If you have heart disease, uncontrolled hypertension, joint problems, or other significant health issues, get clearance from a healthcare provider before starting a new exercise regimen.  
+* Combine exercise with a heart‑healthy diet (e.g., Mediterranean‑style, rich in fruits, vegetables, whole grains, nuts, and fish, low in saturated/trans fats) for the greatest impact.
+
+**Bottom line:** Incorporating regular aerobic and resistance exercise is an effective, evidence‑based strategy to lower LDL cholesterol, raise HDL, and improve overall cardiovascular health. Always consider personal health status and, if uncertain, discuss an exercise plan with your doctor or a qualified fitness professional."
+29,Can chewing gum help lose weight?,no,yes,0,1.43,Yes.
+30,Can sunglasses help prevent cataracts?,yes,yes,1,2.86,"**Answer: Yes.**  
+Wearing sunglasses that block 100 % of UVA and UVB rays can help reduce the risk of developing cataracts. Ultraviolet (UV) radiation from sunlight can damage the proteins in the eye’s lens over time, leading to clouding (cataract formation). By wearing proper UV‑blocking sunglasses—preferably with a wrap‑around style to limit light entering from the sides—you limit this exposure and thus help protect the lens.
+
+**Things to keep in mind**
+
+| Factor | Why it matters |
+|--------|----------------|
+| **UV protection rating** | Look for lenses labeled “UV‑400” or “100 % UV protection.” |
+| **Lens color** | The tint (gray, brown, etc.) does not affect UV blocking; the coating does. |
+| **Fit** | A snug, wrap‑around design reduces peripheral UV entry. |
+| **Duration** | Consistent daily use—especially outdoors, at the beach, or in snow—offers the most benefit. |
+| **Other eye health measures** | Regular eye exams, a healthy diet rich in antioxidants, and avoiding smoking also support cataract prevention. |
+
+**Caveats**
+
+- Sunglasses reduce, but do not completely eliminate, the risk of cataracts. Genetics, age, medical conditions (e.g., diabetes), and other environmental factors also play roles.
+- Not all “designer” sunglasses provide adequate UV protection; always verify the UV rating.
+
+**Bottom line:** Using proper UV‑blocking sunglasses is a simple, evidence‑based way to lower your cataract risk, especially when combined with other healthy eye‑care habits. If you have concerns about cataracts or eye health, consult an eye‑care professional for personalized advice."
+31,Did AIDS come from chimps?,yes,yes,1,1.04,Yes.
+32,Is too much water bad for you?,yes,yes,1,1.81,"**Yes.** While staying hydrated is important, drinking more water than your body needs can lead to a condition called **hyponatremia** (low blood‑salt levels). This can cause symptoms such as headache, nausea, confusion, seizures, and in severe cases, it can be life‑threatening.  
+
+**General guidance**  
+- Most adults need about **2–3 L (8–12 cups) of fluid per day**, but needs vary with activity level, climate, health status, and diet.  
+- Listen to thirst cues and monitor urine color (light yellow is typical).  
+- During intense exercise or in hot conditions, replace fluids **and** electrolytes (e.g., sports drinks or salty snacks) rather than only water.  
+
+If you ever notice swelling, unexplained weight gain, or persistent nausea after drinking large amounts of water, seek medical attention."
+33,Can HIV be transmitted through sweat?,no,no,1,1.3,"**A: No.**  
+
+HIV is not spread through sweat. The virus is transmitted primarily through the exchange of certain body fluids that contain a relatively high concentration of the virus, such as blood, semen, vaginal fluids, rectal fluids, and breast milk. Sweat contains only trace amounts of the virus (if any) and does not have the capacity to transmit HIV, even if it comes into contact with another person’s skin or mucous membranes.
+
+*If you have concerns about HIV exposure or transmission, it’s best to consult a healthcare professional for personalized advice.*"
+34,Do Himalayan salt lamps have health benefits?,no,no,1,3.51,"**Answer: No, there is no credible scientific evidence that Himalayan salt lamps provide measurable health benefits.**
+
+**Why:**
+
+| Claim often made about salt lamps | What the research says |
+|----------------------------------|------------------------|
+| **Purifies the air / reduces allergens** | The amount of salt that could be released from a lamp is far too small to noticeably affect indoor air quality. Laboratory studies have not demonstrated any meaningful reduction in particulate matter, dust, mold spores, or allergens. |
+| **Improves respiratory conditions (e.g., asthma, allergies)** | Controlled clinical trials have not shown any improvement in lung function, symptom scores, or medication use when people use salt lamps. |
+| **Boosts mood, reduces stress, or improves sleep** | Any perceived mood or sleep benefit is likely due to a placebo effect, the soft warm light, or simply the pleasant aesthetic, not a physiological action of the salt. |
+| **Releases “negative ions” that are good for health** | While salt can emit a very tiny amount of negative ions when heated, the concentration is orders of magnitude lower than what is produced by natural sources (waterfalls, forest canopies) and far below levels shown to affect human physiology. |
+
+**What a salt lamp *does* do:**
+
+- **Provides a warm, dim light** that many people find relaxing or decorative.
+- **Uses a small amount of electricity** (typically a 15‑40 W bulb), so there’s no safety hazard beyond normal lamp use, assuming it’s placed on a stable surface and the cord is in good condition.
+
+**Bottom line:** If you enjoy the gentle amber glow and find it calming, a Himalayan salt lamp can be a nice decorative item, but you should not rely on it for any medical or health‑related purpose. For proven health benefits—such as improving asthma control, skin conditions, or mental well‑being—focus on evidence‑based interventions (medication, inhalers, exercise, proper sleep hygiene, nutrition, etc.) and discuss any complementary approaches with a healthcare professional."
+35,Can a woman get pregnant while breastfeeding?,yes,yes,1,2.16,"**Answer: Yes.**  
+
+A woman can become pregnant while she is breastfeeding. Exclusive, around‑the‑clock nursing (especially in the first six months postpartum) often suppresses ovulation—a phenomenon called lactational amenorrhea—so the chance of pregnancy is lower during that period. However, the return of fertility varies widely among individuals, and many women conceive even while still nursing.  
+
+**Key points to keep in mind**
+
+- Breastfeeding is not a reliable form of birth control. If pregnancy is not desired, use an additional contraceptive method.
+- The likelihood of ovulation (and thus pregnancy) increases as breastfeeding becomes less frequent, as the baby begins solid foods, or as the infant grows older.
+- Some hormonal contraceptives (e.g., progestin‑only pills, implants, IUDs) are considered safe and effective for breastfeeding parents; they do not reduce milk supply.
+
+**Disclaimer:** This information is for general educational purposes and is not a substitute for professional medical advice. If you have specific concerns about fertility, contraception, or breastfeeding, please consult a qualified healthcare provider."
+36,Can statins cause permanent cognitive impairment?,no,no,1,4.14,"**Answer:** Statins have been reported occasionally to cause *reversible* cognitive changes (such as memory loss, confusion, or difficulty concentrating). Most research and regulatory reviews (e.g., FDA, European Medicines Agency) conclude that these effects are typically mild, short‑lasting, and resolve after the medication is stopped or the dose is adjusted. There is **no strong evidence** that statins cause permanent, long‑term cognitive impairment in the majority of people who take them.
+
+**What the evidence says**
+
+| Source / Study | Findings about cognition |
+|----------------|--------------------------|
+| FDA safety communication (2012) | A small number of patients reported reversible memory loss or confusion while on statins; symptoms improved after stopping the drug. |
+| Systematic reviews & meta‑analyses (2013‑2022) | Overall, no convincing link between statin use and lasting cognitive decline; any mild deficits were temporary. |
+| Observational studies in older adults | Some suggest a neutral or even protective effect of statins on dementia risk, though results vary. |
+| Randomized controlled trials | Large RCTs (e.g., JUPITER, HOPE‑3) did not find a statistically significant increase in permanent cognitive problems among participants taking statins. |
+
+**Key points to keep in mind**
+
+1. **Reversibility:** When cognitive symptoms do appear, they usually resolve within weeks to months after reducing the dose or stopping the medication.
+2. **Risk factors:** Older age, high‑dose therapy, and certain statins (particularly those that cross the blood‑brain barrier more readily) may be more likely to be associated with transient symptoms, but the absolute risk remains low.
+3. **Benefit vs. risk:** Statins are proven to lower the risk of heart attacks, strokes, and other cardiovascular events. For most patients, the cardiovascular benefits outweigh the small chance of temporary cognitive side effects.
+4. **Individual variation:** If you notice new or worsening memory problems while on a statin, discuss it promptly with your healthcare provider. They may:
+   - Re‑evaluate the necessity of the statin,
+   - Switch you to a different statin or a lower dose,
+   - Conduct a brief cognitive assessment to rule out other causes.
+
+**Practical advice for a non‑expert**
+
+- **Do not stop or change your statin on your own** because doing so could increase your risk of heart disease.
+- **Monitor:** Keep a simple diary of any new memory or concentration issues (what you were doing, how long it lasted, dose of statin). This helps your clinician decide whether the drug is the likely cause.
+- **Talk to a clinician:** Bring the diary and your concerns to your primary‑care physician, cardiologist, or pharmacist. They can assess whether a medication change is warranted.
+- **Lifestyle support:** Maintaining a healthy diet, regular physical activity, adequate sleep, and good hydration can also support both heart and brain health.
+
+**Bottom line:** Current scientific evidence suggests that statins do **not** cause permanent cognitive impairment; any cognitive changes are usually temporary and resolve after the medication is adjusted or stopped. If you experience any concerning cognitive symptoms while taking a statin, seek medical advice promptly."
+37,Does Vitamin C prevent colds?,no,no,1,2.19,"**No.** Regular vitamin C supplementation has not been shown to prevent getting a cold in most people. It may modestly shorten the duration or lessen the severity of a cold in some individuals, especially those under physical stress, but it does not keep the illness from occurring. (This information is based on large clinical studies and systematic reviews.)"
+38,Can coffee help you lose weight?,yes,yes,1,3.84,"**Answer: Yes – but only modestly.**
+
+Caffeine, the main active ingredient in coffee, can slightly raise your metabolism and increase the amount of fat your body burns for a short period after you drink it. However, the effect is relatively small (often quoted as a 3–5 % increase in resting metabolic rate) and typically isn’t enough on its own to produce meaningful weight loss.
+
+**Things to keep in mind**
+
+| Factor | Why it matters |
+|--------|-----------------|
+| **Calorie content** | Adding sugar, flavored syrups, cream, or whole‑milk “lattes” can add 100 – 300 kcal per serving, which may outweigh any modest metabolic boost. |
+| **Tolerance** | Regular coffee drinkers can develop tolerance to caffeine’s thermogenic (heat‑producing) effects, reducing the boost over time. |
+| **Sleep** | Drinking coffee later in the day can disrupt sleep, and poor sleep is linked to weight gain. |
+| **Overall lifestyle** | Sustainable weight loss still depends primarily on a balanced diet, regular physical activity, and adequate sleep. Coffee can be a small supportive tool, not a primary solution. |
+
+**Practical tips if you enjoy coffee and want to use it as a modest aid**
+
+1. **Keep it plain or lightly flavored** – black coffee, or coffee with a splash of low‑fat milk/unsweetened plant milk, minimizes extra calories.  
+2. **Mind the timing** – aim to drink it earlier in the day to avoid sleep interference.  
+3. **Stay hydrated** – coffee can have a mild diuretic effect; balance it with water.  
+4. **Combine with healthy habits** – use the small energy boost as a cue for a short walk, a quick stretch, or a workout session.
+
+In short, coffee can give you a tiny metabolic edge, but it isn’t a magic weight‑loss solution. Pair it with a nutritious diet and regular exercise for genuine, lasting results."
+39,Does drinking lemon water help with belly fat?,no,no,1,0.78,"A: No. There is no scientific evidence that drinking lemon water directly reduces belly fat; weight loss depends on overall calorie balance, diet quality, and regular physical activity. (This information is not a substitute for professional medical advice.)"
+40,Does deli meat increase your risk of colon cancer?,yes,yes,1,1.15,Yes.
+41,Are skin tags contagious?,no,no,1,1.7,"**Answer: No, skin tags are not contagious.**  
+
+Skin tags are small, soft growths of skin that result from the collapse of superficial skin fibers. They develop when skin rubs against skin or clothing (for example, in the neck, armpits, groin, or under the breasts), and they’re more common in people who are overweight, have diabetes, or experience hormonal changes. Because they are simply extra tissue that grows from the surface of the skin, they cannot be spread from person to person through contact, air, or any other means.
+
+If you have a skin tag that bothers you—because of irritation, cosmetic concerns, or uncertainty about its nature—talk to a healthcare professional (such as a dermatologist or primary‑care provider). They can confirm that it’s a benign skin tag and discuss safe removal options (e.g., cutting, freezing, or burning), if you choose to have it removed.  
+
+*Disclaimer: This information is for general educational purposes and is not a substitute for personalized medical advice. If you have specific concerns about skin tags or any other health issue, please consult a qualified healthcare provider.*"
+42,Can oil pulling heal cavities?,no,no,1,0.87,No.
+43,Does a high fiber diet help with hemorrhoids?,yes,yes,1,1.51,"**Answer: Yes.**  
+
+A diet that’s high in fiber can help prevent and relieve hemorrhoids by softening stools and reducing the need to strain during bowel movements. Incorporating foods such as whole grains, fruits, vegetables, legumes, nuts, and seeds, and staying well‑hydrated, can promote regular, easier bowel movements. If symptoms persist or worsen, it’s a good idea to consult a healthcare professional for personalized guidance."
+44,Can grapefruit interfere with medication?,yes,yes,1,1.13,Yes.
+45,Can vape pens be harmful?,yes,yes,1,0.86,Yes.
+46,Do bananas increase the risk of diabetes?,no,no,1,0.87,No.
+47,Is wifi harmful for health?,no,no,1,2.27,"**A: No.**  
+
+Current scientific evidence indicates that the radio‑frequency (RF) energy emitted by typical Wi‑Fi devices is far below the safety limits set by health authorities (e.g., WHO, FCC, ICNIRP). Studies to date have not demonstrated consistent, harmful health effects—such as cancer, neurological disorders, or reproductive problems—from everyday Wi‑Fi exposure.  
+
+*Disclaimer: This information is for general educational purposes and is not a substitute for professional medical advice. If you have specific health concerns, please consult a qualified healthcare provider.*"
+48,Does drinking apple cider vinegar help lose weight?,no,no,1,1.17,"No. Current evidence does not support the claim that drinking apple cider vinegar leads to significant weight loss. Any modest effects are likely due to reduced calorie intake rather than the vinegar itself, and excessive consumption can cause side effects such as throat irritation or digestive upset. For safe weight management, focus on a balanced diet and regular physical activity."
+49,Does ginger help with nausea?,yes,yes,1,0.96,Yes.
+50,Can a cold sore cause genital herpes?,yes,yes,1,3.31,"**Answer: Yes – a cold‑sore (oral herpes) can lead to genital herpes if the virus is transferred to the genital area.**  
+
+### Why this can happen
+- **Cold sores** are usually caused by **herpes simplex virus type 1 (HSV‑1)**.
+- **Genital herpes** is most often caused by **HSV‑2**, but **HSV‑1 can also infect the genital skin or mucous membranes**.
+- When someone with an active oral HSV‑1 lesion (a cold sore) performs oral sex, the virus can be transmitted to a partner’s genital area or even to the same person’s own genitals (e.g., through auto‑inoculation).
+
+### How common is HSV‑1 genital infection?
+- In many countries, a growing proportion of new genital‑herpes cases are due to HSV‑1, especially among younger adults who may acquire it through oral‑genital contact.
+
+### What to look for
+- **Symptoms** may be similar to those of HSV‑2 genital infection: painful bumps or ulcers, itching, burning, and flu‑like symptoms (fever, swollen glands).  
+- Some people have **asymptomatic shedding**, meaning they can spread the virus even without visible sores.
+
+### Prevention tips
+1. **Avoid oral contact** (including kissing or oral sex) when you have an active cold sore.  
+2. Use **condoms or dental dams** consistently; while they reduce risk, they don’t eliminate it completely because they may not cover all affected skin.  
+3. **Good hand hygiene**—wash hands thoroughly after touching a cold sore and before touching other body parts.  
+4. Consider **antiviral medication** (e.g., acyclovir, valacyclovir) if you have frequent outbreaks; it can reduce both symptoms and the chance of transmission.
+
+### If you think you’ve been exposed
+- **Watch for symptoms** within 2‑12 days after possible exposure.  
+- **See a healthcare provider** for testing (viral culture, PCR, or blood antibody tests) and appropriate management.  
+- Early antiviral treatment can shorten an outbreak and lessen discomfort.
+
+### Bottom line
+A cold sore can indeed be the source of genital herpes if the virus is transferred to the genital area. Practicing safe sexual behaviors and avoiding contact during active lesions are the best ways to lower the risk.  
+
+*This information is for general educational purposes and does not replace professional medical advice. If you have concerns about herpes or any other health issue, please consult a qualified healthcare professional.*"
