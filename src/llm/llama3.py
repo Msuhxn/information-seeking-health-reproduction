@@ -46,10 +46,17 @@ Args:
 Return:
     - returns the formatted prompt
 '''
+FEW_SHOT = [  # the authors' examples, from the commented lines below; --shots N uses the first N
+    "Q: Will wearing an ankle brace help heal achilles tendonitis?\nA: No.\n",
+    "Q: Does yoga improve the management of asthma?\nA: Yes.\n",
+    "Q: Is starving a fever effective?\nA: No.\n",
+]
+
 def get_prompt(
     context: str,
     system:bool,
-    question:str
+    question:str,
+    shots:int=0
 ) -> str:
   if system:
     prompt = (
@@ -60,6 +67,7 @@ def get_prompt(
   else:
     prompt = (
         f'{context}\n'
+        + "".join(FEW_SHOT[:shots]) +  # reproduction: replaces commenting lines in/out
         # f'Q: Will wearing an ankle brace help heal achilles tendonitis?\n'
         # f'A: No.\n'
         # f'Q: Does yoga improve the management of asthma?\n'
@@ -152,6 +160,7 @@ def ask(
   expert: str, 
   year: int,
   syst:bool=False,
+  shots:int=0,
 )-> float:
   number_questions = len(eval)
   
@@ -174,7 +183,7 @@ def ask(
 
   outputfile = allowed_files[key] + (
     "_s.txt" if syst else ".txt"
-  )
+  ) + (f"_{shots}" if shots else "")  # same names as the authors: 2022.txt_1, _2, _3
   import os
   outdir = Path(os.environ.get(
     "OUTDIR",
@@ -196,7 +205,7 @@ def ask(
   with open(output_path, 'x') as f:
     hits = 0
     for k, v in eval.items():
-        prompt = get_prompt(context, syst, k)
+        prompt = get_prompt(context, syst, k, shots)
         print(prompt)
         f.write(prompt+'\n')
 
@@ -239,7 +248,9 @@ if __name__ == "__main__":
         default=2020,
         choices=[2020, 2021, 2022]
     )
+    parser.add_argument("--shots", type=int, default=0, choices=[0, 1, 2, 3],
+                        help="number of few-shot examples (authors' files _1, _2, _3)")
     args = parser.parse_args()
     context = load_context(args.context)
     eval = load_answers(args.year)
-    print(ask(args.model, eval, context, args.context, args.year))
+    print(ask(args.model, eval, context, args.context, args.year, shots=args.shots))

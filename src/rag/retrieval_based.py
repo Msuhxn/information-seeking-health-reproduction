@@ -4,13 +4,20 @@ import sys
 import tiktoken
 import pandas as pd
 import argparse
-from transformers import LlamaTokenizerFast
-from nltk.tokenize import word_tokenize
+# reproduction: unused imports (only in commented-out code) removed so the script runs without transformers/nltk
+# from transformers import LlamaTokenizerFast
+# from nltk.tokenize import word_tokenize
+import os
+from pathlib import Path
+
+REPO_DIR = Path(__file__).resolve().parents[2]
+OUT_ROOT = (REPO_DIR / "reproduction" / "outputs").resolve()
 import xml.etree.ElementTree as ET
 from ollama import chat
 from ollama import ChatResponse
 
 API_KEY=""
+NUM_CTX = int(os.environ.get("NUM_CTX", "8192"))  # reproduction: Ollama's default is smaller and can cut long passages
 
 '''
 This method loads a context from file.
@@ -144,10 +151,15 @@ def ask(
   number_questions = len(eval)
   
   outputfile = expert + str(year) + '_' + str(top)+'.txt'
-  path = 'outputs/'+model+'/'+outputfile
-  if "llama" in model:
-    path = 'outputs/llama3/'+outputfile
-  with open(path, 'w+') as f:
+  # reproduction: the original wrote to outputs/llama3/ with mode 'w+', which overwrote the authors' files
+  # (and put MedLlama3 in the llama3 folder). Now: OUTDIR, or reproduction/outputs/<model>/rag; never overwrite.
+  folder = "medllama3" if "med42" in model else ("llama3" if "llama3" in model else model.replace("/", "_").replace(":", "_"))
+  outdir = Path(os.environ.get("OUTDIR", str(OUT_ROOT / folder / "rag"))).resolve()
+  outdir.relative_to(OUT_ROOT)  # only inside reproduction/outputs
+  outdir.mkdir(parents=True, exist_ok=True)
+  path = outdir / outputfile
+  print("Writing to", path, "| num_ctx", NUM_CTX)
+  with open(path, 'x') as f:
     hits = 0
     for k, v in eval.items():
 
@@ -183,7 +195,7 @@ def ask(
             'content': prompt + '\nYou are only allowed to respond with either \'yes\' or \'no\'. Do not provide any other text or explanation.\nYour Answer:',
           },
           
-        ],options={'temperature': 0})
+        ],options={'temperature': 0, 'num_ctx': NUM_CTX})  # reproduction: num_ctx set explicitly (long passages)
 
         result = response['message']['content']
 
@@ -240,9 +252,9 @@ if __name__ == "__main__":
     openai.api_key = API_KEY
     parser = argparse.ArgumentParser()
     parser.add_argument('--model', '-m', nargs='?', default="llama3.1:8b-instruct-q8_0") # thewindmom/llama3-med42-8b 
-    parser.add_argument("--context", '-c', nargs='?', default="") # the other context we are going to evaluate with retrieval-based approach is expert
-    parser.add_argument("--top", '-t', nargs='?', default=1)
-    parser.add_argument("--year", '-y', nargs='?', default=2020)
+    parser.add_argument("--context", '-c', default="", choices=["", "expert"]) # the other context we are going to evaluate with retrieval-based approach is expert
+    parser.add_argument("--top", '-t', type=int, default=1, choices=[1, 2, 3, 4, 5, 123])
+    parser.add_argument("--year", '-y', type=int, default=2020, choices=[2020, 2021, 2022])
     args = parser.parse_args()
 
     if "llama" in args.model: ### we change the endpoint for Llama (it needs that the server is listening)

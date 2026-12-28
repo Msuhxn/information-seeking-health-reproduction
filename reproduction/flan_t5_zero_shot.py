@@ -47,7 +47,17 @@ def load_context(context: str) -> str:
 # 3. Generate zero-shot prompt
 # --------------------------------------------------
 
-def get_prompt(context: str, question: str) -> str:
+FEW_SHOT = [  # the authors' examples from src/llm/t5-lm.py; --shots N uses the first N
+    "Q: Will wearing an ankle brace help heal achilles tendonitis?\nA: No.\n",
+    "Q: Does yoga improve the management of asthma?\nA: Yes.\n",
+    "Q: Is starving a fever effective?\nA: No.\n",
+]
+
+
+def get_prompt(context: str, question: str, shots: int = 0) -> str:
+
+    if shots:  # same format as the authors' few-shot script t5-lm.py
+        return f"{context}\n" + "".join(FEW_SHOT[:shots]) + f"Q: {question} A:\n"
 
     if context:
         return f"{context}\n{question}"
@@ -76,10 +86,17 @@ def load_answers(year: str) -> dict:
 
     for topic in root.findall("topic"):
 
-        query = topic.find("question").text
-        answer = topic.find("answer").text
+        if str(year) == "2022":
+            query = topic.find("question").text
+            answer = topic.find("answer").text
+        elif str(year) == "2021":  # 2021 stores "helpful"/"unhelpful" (same mapping as the authors)
+            query = topic.find("description").text
+            answer = "yes" if topic.find("stance").text == "helpful" else "no"
+        else:  # 2020
+            query = topic.find("description").text
+            answer = topic.find("answer").text
 
-        answers[query.rstrip()] = answer
+        answers[query.rstrip()] = answer.strip().lower()
 
     return answers
 
@@ -95,7 +112,9 @@ def predict(
     year: str,
     model,
     tokenizer,
-    limit: int = None
+    limit: int = None,
+    shots: int = 0,
+    max_length: int = None
 ) -> float:
 
     if limit is not None:
@@ -109,7 +128,7 @@ def predict(
 
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-    run_type = f"test_{limit}" if limit else "full"
+    run_type = (f"{shots}shot_" if shots else "") + (f"maxlen{max_length}_" if max_length else "") + (f"test_{limit}" if limit else "full")
 
     outputfile = (
         OUTPUT_DIR
@@ -137,13 +156,13 @@ def predict(
         f.write(f"Prompt type: {prompt_type}\n")
         f.write(f"Number of questions: {n}\n")
         f.write(f"Generation config: {model.generation_config}\n")
-        f.write("do_sample=False, num_beams=1\n\n")
+        f.write(f"do_sample=False, num_beams=1, shots={shots}, max_length={max_length}\n\n")
 
         for i, (question, answer) in enumerate(
             answers.items(), start=1
         ):
 
-            prompt = get_prompt(context, question)
+            prompt = get_prompt(context, question, shots)
 
             print(f"\nQuestion {i}/{n}")
             print(prompt)
@@ -161,7 +180,8 @@ def predict(
                 outputs = model.generate(
                     **inputs,
                     do_sample=False,
-                    num_beams=1
+                    num_beams=1,
+                    **({"max_length": max_length} if max_length else {})
                 )
 
             response = tokenizer.batch_decode(
@@ -226,8 +246,23 @@ if __name__ == "__main__":
 
     parser.add_argument(
         "--year",
-        choices=["2022"],
+        choices=["2020", "2021", "2022"],
         default="2022"
+    )
+
+    parser.add_argument(
+        "--shots",
+        type=int,
+        choices=[0, 1, 2, 3],
+        default=0,
+        help="few-shot examples (authors' files 2022_1, _2, _3)"
+    )
+
+    parser.add_argument(
+        "--max-length",
+        type=int,
+        default=None,
+        help="optional test: the old transformers default was 20"
     )
 
     parser.add_argument(
@@ -251,12 +286,12 @@ if __name__ == "__main__":
 
     print(f"Total questions loaded: {len(answers)}")
 
-    if len(answers) != 50:
+    if len(answers) != (49 if args.year == "2020" else 50):  # 2020 has one duplicate question
         raise ValueError(
-            f"Expected 50 questions, found {len(answers)}."
+            f"Unexpected number of questions: {len(answers)}."
         )
 
-    run_type = f"test_{args.limit}" if args.limit else "full"
+    run_type = (f"{args.shots}shot_" if args.shots else "") + (f"maxlen{args.max_length}_" if args.max_length else "") + (f"test_{args.limit}" if args.limit else "full")
 
     outputfile = (
         OUTPUT_DIR
@@ -299,7 +334,9 @@ if __name__ == "__main__":
         year=args.year,
         model=model,
         tokenizer=tokenizer,
-        limit=args.limit
+        limit=args.limit,
+        shots=args.shots,
+        max_length=args.max_length
     )
 
     total_runtime = time.perf_counter() - total_start

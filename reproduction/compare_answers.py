@@ -20,7 +20,10 @@ def load_topics(year):
         out[q.rstrip()] = a.strip().lower()
     return list(out.items())
 
-MARKERS = ['We are a committee', 'We are a non-expert', 'I am a non-expert', 'You are a helpful medical assistant', 'Accuracy:']
+MARKERS = ['We are a committee', 'We are a non-expert', 'I am a non-expert', 'You are a helpful medical assistant', 'Accuracy:',
+           'Provide an answer to the question',  # RAG prompts: stop before the next evidence text
+           'Q: Will wearing an ankle brace',      # few-shot prompts: stop before the next examples
+           'Ground truth:']                      # Flan-T5 files from flan_t5_zero_shot.py
 
 def answers(path, topics):
     txt = open(path, encoding='utf-8', errors='replace').read()
