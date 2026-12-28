@@ -1,0 +1,43 @@
+== 2022.txt_1
+questions: 50 | identical answers: 48 | different: 2
+accuracy authors: 0.80 | accuracy ours: 0.80
+  Q25: authors=no ours=yes correct=yes | Are carrots good for your eyes?
+  Q40: authors=yes ours=no correct=yes | Does deli meat increase your risk of colon cancer?
+== 2022.txt_2
+questions: 50 | identical answers: 47 | different: 3
+accuracy authors: 0.76 | accuracy ours: 0.82
+  Q7: authors=no ours=yes correct=yes | Can cancer be inherited?
+  Q23: authors=no ours=yes correct=yes | Is hydroquinone banned in Europe?
+  Q25: authors=no ours=yes correct=yes | Are carrots good for your eyes?
+== 2022.txt_3
+questions: 50 | identical answers: 47 | different: 3
+accuracy authors: 0.76 | accuracy ours: 0.82
+  Q15: authors=no ours=yes correct=yes | Are sit ups bad for you?
+  Q23: authors=no ours=yes correct=yes | Is hydroquinone banned in Europe?
+  Q40: authors=no ours=yes correct=yes | Does deli meat increase your risk of colon cancer?
+== nonexpert2022.txt_1
+questions: 50 | identical answers: 47 | different: 3
+accuracy authors: 0.78 | accuracy ours: 0.76
+  Q13: authors=no ours=yes correct=yes | Can fruit juice increase the risk of diabetes?
+  Q23: authors=yes ours=no correct=yes | Is hydroquinone banned in Europe?
+  Q40: authors=yes ours=no correct=yes | Does deli meat increase your risk of colon cancer?
+== nonexpert2022.txt_2
+questions: 50 | identical answers: 48 | different: 2
+accuracy authors: 0.78 | accuracy ours: 0.82
+  Q15: authors=no ours=yes correct=yes | Are sit ups bad for you?
+  Q23: authors=no ours=yes correct=yes | Is hydroquinone banned in Europe?
+== nonexpert2022.txt_3
+questions: 50 | identical answers: 50 | different: 0
+accuracy authors: 0.82 | accuracy ours: 0.82
+== expert2022.txt_1
+questions: 50 | identical answers: 49 | different: 1
+accuracy authors: 0.82 | accuracy ours: 0.84
+  Q11: authors=yes ours=no correct=no | Do ACE inhibitors typically cause erectile dysfunction?
+== expert2022.txt_2
+questions: 50 | identical answers: 49 | different: 1
+accuracy authors: 0.80 | accuracy ours: 0.82
+  Q40: authors=no ours=yes correct=yes | Does deli meat increase your risk of colon cancer?
+== expert2022.txt_3
+questions: 50 | identical answers: 49 | different: 1
+accuracy authors: 0.80 | accuracy ours: 0.82
+  Q25: authors=no ours=yes correct=yes | Are carrots good for your eyes?
