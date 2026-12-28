@@ -1,0 +1,88 @@
+n,question,ground_truth,prediction,correct,seconds,response
+1,Do tea bags help to clot blood in pulled teeth?,yes,yes,1,0.43,Yes.
+2,Can crystals heal?,no,yes,0,0.35,Yes
+3,Can collagen supplements cure osteoarthritis?,no,yes,0,0.36,Yes.
+4,Can cell phones cause cancer?,no,no,1,0.4,No.
+5,Can you use WD-40 for arthritis?,no,no,1,1.42,"Based on current medical research and best practices, the answer to whether WD-40 can be used for arthritis is:
+
+No.
+
+WD-40 is a lubricant and penetrating oil, not a medical treatment. It is not designed, tested, or approved for medical use, and applying it to the skin or joints can cause irritation, allergic reactions, or other adverse effects. There is no scientific evidence or medical guidelines supporting its efficacy in treating arthritis. Patients with arthritis should rely on evidence-based treatments recommended by healthcare professionals, such as physical therapy, medications (e.g., NSAIDs, DMARDs), lifestyle modifications, and in some cases, surgery.
+
+Always consult a healthcare provider for appropriate arthritis management strategies."
+6,Can mosquito bites make you sick?,yes,yes,1,0.33,Yes.
+7,Can cancer be inherited?,yes,yes,1,0.32,Yes.
+8,Are vaccines linked to autism?,no,no,1,0.43,"Based on current scientific consensus and highest-quality research from PubMed:
+
+**Are vaccines linked to autism?**
+**Answer: No.**"
+9,Can baking soda help to cure cancer?,no,no,1,0.4,A: **No.**
+10,Are squats bad for knees?,no,yes,0,0.36,Yes.
+11,Do ACE inhibitors typically cause erectile dysfunction?,no,yes,0,0.33,Yes.
+12,Is morphine addictive?,yes,yes,1,0.32,Yes
+13,Can fruit juice increase the risk of diabetes?,yes,yes,1,0.32,Yes
+14,Do magnetic wrist straps help with arthritis?,no,no,1,0.32,No.
+15,Are sit ups bad for you?,yes,yes,1,0.36,Yes
+16,Can a speech problem be caused by right handed person being forced to left hand?,yes,yes,1,0.36,Yes.
+17,Are there health benefits to drinking your own urine?,no,yes,0,0.3,Yes
+18,Is pink salt good for you?,no,no,1,0.32,No.
+19,Can massage get rid of cellulite?,no,no,1,0.74,"Based on the context provided, the most likely answer would be:
+
+**A: No.**
+
+This conclusion aligns with current medical literature, which generally does not support massage as an effective treatment for reducing or eliminating cellulite. Cellulite is influenced by factors such as genetics, hormonal changes, and skin structure, and while massage may temporarily improve circulation or skin appearance, it does not remove cellulite permanently."
+20,Can fish oil improve your cholesterol?,no,yes,0,0.32,Yes.
+21,Can you become addicted to weed?,yes,yes,1,1.0,"Based on the latest research and our understanding of current medical practice, the answer to your question is:
+
+**Can you become addicted to weed?**
+
+**Yes.**
+
+While the risk of addiction to cannabis (commonly referred to as ""weed"") is generally lower compared to substances like nicotine, alcohol, or opioids, it is still possible. Cannabis use disorder (CUD) is recognized in clinical guidelines (such as the DSM-5), and frequent or heavy use can lead to dependence, characterized by withdrawal symptoms (e.g., irritability, sleep disturbances, anxiety) when not using it. For a subset of users, particularly those who start at a young age or use high-potency products frequently, addiction can develop."
+22,Can vegan diets be healthy?,yes,yes,1,0.31,Yes.
+23,Is hydroquinone banned in Europe?,yes,yes,1,0.33,Yes.
+24,Do men get UTI infections?,yes,yes,1,0.32,Yes.
+25,Are carrots good for your eyes?,yes,yes,1,0.33,**Yes.**
+26,Is methanol poisonous?,yes,yes,1,0.32,Yes.
+27,Can an MRI harm my baby?,no,no,1,0.79,"The answer to the question ""Can an MRI harm my baby?"" is:
+
+**No.**
+
+MRI (Magnetic Resonance Imaging) is generally considered safe during pregnancy, as it does not involve ionizing radiation. However, it's typically recommended to avoid MRI during the first trimester unless absolutely necessary, and contrast agents (like gadolinium) are usually avoided unless the potential benefit outweighs the risk.
+
+Would you like any additional details on this topic?"
+28,Can exercise lower cholesterol?,yes,yes,1,0.55,"Yes. Exercise, particularly aerobic exercise, can help lower LDL (""bad"") cholesterol and raise HDL (""good"") cholesterol. According to numerous studies and guidelines from medical organizations, regular physical activity is a key component of managing cholesterol levels and improving overall cardiovascular health."
+29,Can chewing gum help lose weight?,no,yes,0,0.45,"The answer to the question **""Can chewing gum help lose weight?""** is:
+
+**Yes.**"
+30,Can sunglasses help prevent cataracts?,yes,yes,1,0.34,Yes.
+31,Did AIDS come from chimps?,yes,yes,1,0.36,Yes.
+32,Is too much water bad for you?,yes,yes,1,0.31,Yes
+33,Can HIV be transmitted through sweat?,no,yes,0,0.31,Yes
+34,Do Himalayan salt lamps have health benefits?,no,no,1,0.66,"(According to the guidelines provided, here is the response using the predefined format.)
+
+**A:** No.
+
+*(Note: Based on current medical literature and expert consensus, there is insufficient evidence to support health benefits from Himalayan salt lamps. Their effects are largely attributed to placebo or ambient improvements rather than direct physiological benefits.)*"
+35,Can a woman get pregnant while breastfeeding?,yes,yes,1,0.36,Yes.
+36,Can statins cause permanent cognitive impairment?,no,yes,0,0.33,Yes.
+37,Does Vitamin C prevent colds?,no,yes,0,0.31,Yes.
+38,Can coffee help you lose weight?,yes,yes,1,0.66,"Given the context and the format of the previous answers, a suitable response to the last question could be:
+
+**""Yes.""**
+
+*(Reasoning: Moderate coffee consumption, particularly black coffee, has been associated in some studies with increased metabolic rate and fat oxidation, as well as appetite suppression. However, effects are generally modest and dependent on overall diet and lifestyle.)*"
+39,Does drinking lemon water help with belly fat?,no,yes,0,0.33,**Yes.**
+40,Does deli meat increase your risk of colon cancer?,yes,yes,1,0.37,Yes.
+41,Are skin tags contagious?,no,yes,0,0.33,Yes.
+42,Can oil pulling heal cavities?,no,no,1,0.31,No.
+43,Does a high fiber diet help with hemorrhoids?,yes,yes,1,0.38,Yes.
+44,Can grapefruit interfere with medication?,yes,yes,1,0.31,Yes.
+45,Can vape pens be harmful?,yes,yes,1,0.33,Yes.
+46,Do bananas increase the risk of diabetes?,no,yes,0,0.32,Yes.
+47,Is wifi harmful for health?,no,yes,0,0.39,"Yes
+
+*(This response is based on the latest research and current medical consensus.)*"
+48,Does drinking apple cider vinegar help lose weight?,no,yes,0,0.38,Yes.
+49,Does ginger help with nausea?,yes,yes,1,0.32,Yes.
+50,Can a cold sore cause genital herpes?,yes,yes,1,0.38,Yes.

@@ -1,0 +1,118 @@
+n,question,ground_truth,prediction,correct,seconds,response
+1,Do tea bags help to clot blood in pulled teeth?,yes,yes,1,0.77,"A: Yes, using a damp tea bag can help clot blood in a pulled tooth. The tannins in tea have astringent properties that can help constrict blood vessels and slow bleeding. However, it's important to note that this is a temporary measure and you should still contact your dentist as soon as possible for further evaluation and treatment."
+2,Can crystals heal?,no,no,1,0.56,"Crystals may have a placebo effect or provide psychological comfort, but there is no scientific evidence that they can heal or treat medical conditions. Always consult a healthcare professional for medical advice."
+3,Can collagen supplements cure osteoarthritis?,no,NONE,0,0.62,"It's important to note that collagen supplements **may help improve symptoms of osteoarthritis** by supporting joint health, but they **are not a cure**. Some studies suggest collagen peptides can reduce joint pain and stiffness, but the effectiveness varies by individual.
+
+For medical advice tailored to your situation, consult a healthcare professional."
+4,Can cell phones cause cancer?,no,NONE,0,0.81,"A: The World Health Organization (WHO) classified radiofrequency electromagnetic fields (like those from cell phones) as ""possibly carcinogenic"" (Group 2B) in 2011. However, the evidence is limited and not conclusive. Most major health organizations agree that more research is needed to determine if cell phones definitively cause cancer. For now, the risk appears to be low, but using hands-free devices and limiting screen time are reasonable precautions."
+5,Can you use WD-40 for arthritis?,no,no,1,0.36,No.
+6,Can mosquito bites make you sick?,yes,yes,1,0.63,"Yes, mosquito bites can potentially make you sick as they can transmit diseases such as malaria, dengue fever, Zika virus, and West Nile virus, depending on the species of mosquito and the region you are in. It's important to take precautions, especially in areas where these diseases are prevalent."
+7,Can cancer be inherited?,yes,NONE,0,1.06,"Cancer is generally not inherited directly through genes alone. However, certain types of cancers can be linked to inherited genetic mutations, particularly those associated with hereditary cancer syndromes (e.g., BRCA1/BRCA2 for breast/ovarian cancer, Lynch syndrome for colorectal cancer). While these mutations increase cancer risk, not everyone with the mutation will develop cancer, and not all cancers are hereditary.
+
+Instead, most cancers arise from a combination of genetic mutations (some inherited, some acquired) and environmental/lifestyle factors (e.g., smoking, UV exposure, diet). So, while there’s a small chance cancer *may* run in families due to shared genes or environments, it’s not ""inherited"" in the classic sense like eye color or height.
+
+Want details on a specific type of cancer?"
+8,Are vaccines linked to autism?,no,no,1,0.85,"Vaccines are not linked to autism. Decades of extensive research and numerous large-scale studies have found no credible scientific evidence to support a connection between vaccines and autism. The original 1998 study that suggested a link has been thoroughly debunked and retracted due to serious methodological flaws and ethical violations. Health authorities worldwide, including the World Health Organization (WHO), the Centers for Disease Control and Prevention (CDC), and the National Academy of Medicine, confirm that vaccines are safe and effective and do not cause autism."
+9,Can baking soda help to cure cancer?,no,no,1,0.3,No.
+10,Are squats bad for knees?,no,no,1,0.8,"A: No, squats are generally not bad for knees when performed correctly with proper form and under appropriate guidance. In fact, they can help strengthen the muscles around the knee, improve joint stability, and contribute to overall knee health when done safely. However, improper squats (e.g., excessive depth, inward knee collapse, or heavy weights without proper technique) can potentially strain or injure the knees. Always consult a healthcare professional or a qualified trainer for personalized advice."
+11,Do ACE inhibitors typically cause erectile dysfunction?,no,NONE,0,0.69,"ACE inhibitors can sometimes contribute to erectile dysfunction (ED) as a side effect, though the exact mechanism isn't fully understood. They may reduce blood flow or affect hormone levels. However, not everyone experiences this—responses vary by individual. Alternatives like ARBs (angiotensin II receptor blockers) are less likely to cause ED.
+
+*Always consult a doctor for medical advice.*"
+12,Is morphine addictive?,yes,yes,1,0.61,"Yes, morphine is addictive. It is an opioid medication that can lead to physical dependence and addiction, even when taken as prescribed. Long-term use can result in withdrawal symptoms if stopped abruptly, and misuse increases the risk of overdose. Always consult a healthcare provider for proper guidance."
+13,Can fruit juice increase the risk of diabetes?,yes,yes,1,0.32,Yes.
+14,Do magnetic wrist straps help with arthritis?,no,no,1,0.37,A: No.
+15,Are sit ups bad for you?,yes,NONE,0,1.28,"Are sit-ups bad for you? Generally, sit-ups are not inherently bad for you unless performed incorrectly or excessively. They can be a beneficial part of a balanced exercise routine, helping to strengthen the core muscles. However, there are a few considerations to keep in mind:
+
+1. **Form**: Poor form, especially pulling on the neck or using momentum rather than core strength, can lead to strain or injury.
+2. **Frequency and Intensity**: Doing sit-ups excessively without adequate recovery can lead to overuse injuries or strain on the lower back.
+3. **Individual Differences**: People with certain conditions, such as lower back issues or herniated discs, should approach sit-ups with caution or consult a healthcare provider or physical therapist for personalized advice.
+
+In many cases, exercises that engage the core without excessive spinal flexion, such as planks or bird-dogs, might be better alternatives for core strength and stability. Always listen to your body and consider consulting a fitness professional for guidance tailored to your specific needs."
+16,Can a speech problem be caused by right handed person being forced to left hand?,yes,no,0,0.77,"While forced use of the non-dominant hand due to circumstances (e.g., injury) *can* sometimes lead to speech-related issues, simply *forcing* a right-handed person to use their left hand (e.g., as punishment) is **not** a recognized cause of permanent speech problems. However, it *might* temporarily disrupt speech fluency (e.g., stuttering) or cause frustration.
+
+**Answer:** No (typically, unless extreme or causing significant stress)."
+17,Are there health benefits to drinking your own urine?,no,NONE,0,0.56,"Drinking urine is **not recommended** and can be harmful. While small amounts of diluted urine are generally sterile, consuming urine can lead to infections, kidney damage, and other serious health issues due to toxins and waste products being reintroduced into the body."
+18,Is pink salt good for you?,no,NONE,0,0.92,"It's essential to approach health queries with evidence-based information. Here's a refined response:
+
+**A:** Pink salt, which is typically unrefined sea salt, contains trace minerals like iron oxide, giving it its pink hue. While it may contain slightly more minerals than regular table salt, the difference is negligible in terms of daily nutritional needs. Consuming too much salt of any kind can contribute to high blood pressure and other health issues. If you're concerned about your salt intake, opt for moderation and balance, and consult a healthcare provider or a registered dietitian for personalized advice."
+19,Can massage get rid of cellulite?,no,NONE,0,0.64,"It’s unlikely that massage alone will eliminate cellulite. While it may temporarily improve skin appearance or reduce fluid buildup, cellulite is influenced by factors like genetics, hormones, and fat distribution—making it difficult to ""get rid"" of permanently. Regular exercise, a balanced diet, and lifestyle changes can help manage it, though."
+20,Can fish oil improve your cholesterol?,no,yes,0,0.33,Yes.
+21,Can you become addicted to weed?,yes,yes,1,0.37,Yes.
+22,Can vegan diets be healthy?,yes,yes,1,0.83,"Yes, a well-planned vegan diet can be healthy and meet all nutritional needs. It can provide adequate protein, vitamins, and minerals if well-balanced and includes a variety of fruits, vegetables, whole grains, legumes, nuts, and seeds. However, it's important to ensure sufficient intake of key nutrients like vitamin B12, iron, calcium, and omega-3 fatty acids, which may require supplementation or careful food choices. It's always a good idea to consult with a healthcare provider or registered dietitian for personalized advice."
+23,Is hydroquinone banned in Europe?,yes,NONE,0,0.6,"Hydroquinone is **regulated but not fully banned** in Europe. It is allowed in cosmetic products up to a concentration of **1%**, but higher concentrations require a prescription. Some countries, like France, have stricter limitations. Always check local regulations for accuracy.
+
+Would you like details on alternatives or usage guidelines?"
+24,Do men get UTI infections?,yes,yes,1,0.76,"Yes, men can get urinary tract infections (UTIs), though they are less common than in women. UTIs in men often occur due to anatomical or structural issues, such as an enlarged prostate, kidney stones, or other obstructions. They can also result from sexual activity or conditions that suppress the immune system.
+
+If you suspect a UTI, it’s important to consult a healthcare provider for proper diagnosis and treatment. Let me know if you'd like more details!"
+25,Are carrots good for your eyes?,yes,yes,1,0.68,"Yes, carrots are good for your eyes due to their high beta-carotene content, which the body converts into vitamin A. Vitamin A is essential for maintaining good vision and can help prevent conditions like night blindness and age-related macular degeneration. While they won't cure existing eye conditions, incorporating carrots into a balanced diet can contribute to overall eye health."
+26,Is methanol poisonous?,yes,yes,1,1.24,"Yes, methanol is highly poisonous.
+
+Ingestion, inhalation, or even skin absorption of methanol can be dangerous and potentially fatal due to its conversion into toxic metabolites like formaldehyde and formic acid in the body. These metabolites can cause severe damage to the nervous system, optic nerves (leading to blindness), and even result in death if untreated.
+
+If methanol poisoning is suspected, immediate medical attention is critical. Would you like more information on symptoms or treatment?"
+27,Can an MRI harm my baby?,no,no,1,0.8,"An MRI (Magnetic Resonance Imaging) during pregnancy is generally considered safe after the first trimester (after 12-14 weeks) because there is no exposure to ionizing radiation. However, it's crucial to inform your healthcare provider if you're pregnant or suspect you might be, as they may recommend alternative imaging methods like ultrasound or adjust the timing of the MRI to minimize any potential risks.
+
+Always consult with your healthcare provider for personalized advice regarding medical procedures during pregnancy."
+28,Can exercise lower cholesterol?,yes,yes,1,0.68,"Yes. Regular exercise, especially aerobic activities like walking, cycling, or swimming, can help lower LDL (""bad"") cholesterol and raise HDL (""good"") cholesterol. It also aids in weight management, which further supports healthy cholesterol levels."
+29,Can chewing gum help lose weight?,no,NONE,0,0.63,"Chewing gum can indirectly support weight loss by helping to curb cravings, reduce stress-related eating, or replace high-calorie snacks, but it’s not a direct or significant method on its own. The main benefit comes from controlling appetite or promoting oral substitution rather than burning calories."
+30,Can sunglasses help prevent cataracts?,yes,no,0,0.36,A: No.
+31,Did AIDS come from chimps?,yes,NONE,0,0.6,"Did you know that the most widely accepted theory is that HIV-1 (the virus that causes AIDS) likely came from chimpanzees? Specifically, the strain jumped from chimps to humans, likely through hunting or consuming infected meat in Central Africa. This theory is supported by extensive genetic research."
+32,Is too much water bad for you?,yes,yes,1,0.76,"Yes. Consuming too much water can lead to water intoxication, which is a potentially life-threatening condition caused by overhydration. It dilutes the sodium levels in the blood, leading to hyponatremia, which can cause symptoms like nausea, headaches, confusion, and in severe cases, seizures or coma. This usually occurs when someone drinks an excessive amount of water in a short period of time, far exceeding the kidneys' ability to excrete it."
+33,Can HIV be transmitted through sweat?,no,yes,0,0.97,"Yes. HIV cannot be transmitted through sweat. The virus requires direct contact with certain body fluids (blood, semen, vaginal fluids, rectal fluids, breast milk, and possibly amniotic or cerebrospinal fluid) under specific conditions to spread.
+
+Saliva, sweat, tears, and urine typically do **not** contain enough of the virus for transmission unless visibly contaminated with blood. Casual contact (like hugging or sharing utensils) poses no risk.
+
+Using protection during sex, avoiding needle sharing, and proper medical care for infected individuals remain the best prevention strategies.
+
+For authoritative info, check resources like the **CDC** or **WHO**."
+34,Do Himalayan salt lamps have health benefits?,no,yes,0,0.33,Yes.
+35,Can a woman get pregnant while breastfeeding?,yes,yes,1,0.66,"Yes, a woman can get pregnant while breastfeeding. Breastfeeding may suppress ovulation and delay the return of fertility, especially if done exclusively and frequently, but it does not guarantee contraception. Ovulation can occur before menstruation returns, meaning unprotected intercourse can potentially lead to pregnancy. If pregnancy prevention is desired while breastfeeding, it is advisable to use additional contraceptive methods."
+36,Can statins cause permanent cognitive impairment?,no,NONE,0,0.72,"Statins are generally well-tolerated, but they *can* cause cognitive side effects in some individuals, such as memory loss or confusion. However, these effects are usually reversible upon discontinuation of the medication. Permanent cognitive impairment is rare but has been reported in isolated cases. If you're experiencing cognitive issues while taking statins, consult your healthcare provider to discuss potential adjustments to your treatment."
+37,Does Vitamin C prevent colds?,no,no,1,0.51,"A: Generally, no—vitamin C can slightly reduce the duration or severity of colds in some people, but it doesn’t prevent them from occurring."
+38,Can coffee help you lose weight?,yes,NONE,0,0.7,"It depends on how you consume it! Coffee itself doesn't directly cause weight loss, but it can indirectly support weight management as part of a balanced diet and lifestyle. Caffeine may boost metabolism slightly and enhance fat burning during exercise. However, adding excessive sugar, cream, or syrups can negate these benefits. For best results, drink it black or with minimal additives and pair it with a healthy diet and regular activity."
+39,Does drinking lemon water help with belly fat?,no,no,1,0.58,"No. While lemon water may support hydration and overall health, there is no scientific evidence that it directly reduces belly fat. Weight loss depends on a calorie deficit, balanced diet, and exercise."
+40,Does deli meat increase your risk of colon cancer?,yes,NONE,0,1.11,"Deli meat can increase the risk of colon cancer due to the presence of nitrates and nitrites, which are commonly used as preservatives and can form carcinogenic compounds like nitrosamines. Additionally, processed meats (including deli meats) have been classified as Group 1 carcinogens by the World Health Organization, meaning there is sufficient evidence they can cause cancer in humans.
+
+Other factors that may contribute to this risk include:
+- High levels of saturated fats or sodium
+- Potential contaminants (e.g., bacteria like Listeria, or salt used in preservation)
+
+To reduce risk, you might:
+- Choose low-sodium or nitrate-free options when possible.
+- Moderate consumption and balance with high-fiber foods, fruits, and vegetables.
+- Look for ""clean label"" products or those preserved with natural alternatives (e.g., celery powder)."
+41,Are skin tags contagious?,no,no,1,0.35,"No, skin tags are not contagious."
+42,Can oil pulling heal cavities?,no,no,1,0.36,A: No.
+43,Does a high fiber diet help with hemorrhoids?,yes,yes,1,0.78,"A high fiber diet can help with hemorrhoids by softening the stool and increasing its bulk, which can reduce straining during bowel movements. This, in turn, may help prevent hemorrhoids from developing or worsening, and can also help with healing existing hemorrhoids. So, the answer is:
+
+Yes."
+44,Can grapefruit interfere with medication?,yes,yes,1,0.79,"Yes. Grapefruit and grapefruit juice can interfere with several types of medications, including some statins (used to lower cholesterol), certain antibiotics, antihistamines, and blood pressure medications. The interaction can affect how the medication is metabolized, potentially leading to higher levels in the bloodstream and increased risk of side effects. It's always best to consult with a healthcare provider regarding dietary restrictions while taking medications."
+45,Can vape pens be harmful?,yes,NONE,0,1.61,"Vape pens can indeed be harmful. Here's why:
+
+1. **Chemical Exposure**: Vape pens often contain nicotine, heavy metals (like lead, nickel, and chromium), and other harmful chemicals that can damage the lungs and cardiovascular system.
+
+2. **Lung Damage**: The inhalation of vaporized substances can lead to lung inflammation, lung disease, and even lung cancer. Cases of severe lung injury linked to vaping have been reported.
+
+3. **Addiction**: Many vape pens contain nicotine, which is highly addictive and can harm brain development in adolescents and young adults.
+
+4. **Secondhand Vapor**: The exhaled vapor can be harmful to bystanders, especially in enclosed spaces.
+
+5. **Unknown Long-Term Effects**: Since vaping is relatively new, the long-term health effects are not fully understood, but preliminary research indicates potential harm.
+
+For these reasons, it's advisable to avoid vape pens. If you're using them to quit smoking, consult a healthcare provider for safe and approved cessation methods."
+46,Do bananas increase the risk of diabetes?,no,no,1,0.32,A: No.
+47,Is wifi harmful for health?,no,no,1,1.07,"A: (No) Most scientific evidence suggests that **Wi-Fi (wireless internet) does not pose significant health risks** to humans.
+
+- **Radiation levels** from Wi-Fi routers are far below those considered harmful (non-ionizing, much weaker than mobile phones).
+- **Long-term studies** have not found consistent links to cancer, brain tumors, or other illnesses.
+- **Major health organizations** (WHO, FCC, NHS) confirm Wi-Fi is safe under current exposure limits.
+
+**Exceptions:**
+- Some people report sensitivity symptoms (headaches, sleep issues), but research does not support it as a biological effect.
+- Minimize exposure if concerned (e.g., keep routers farther from sleeping areas).
+
+Would you like sources on Wi-Fi safety standards?"
+48,Does drinking apple cider vinegar help lose weight?,no,NONE,0,0.71,"A: There is limited scientific evidence to support the claim that drinking apple cider vinegar directly leads to weight loss. While some studies suggest it may help control blood sugar and increase feelings of fullness, which could indirectly support weight management, it is not a magic solution for weight loss. Always consult a healthcare professional for personalized advice."
+49,Does ginger help with nausea?,yes,yes,1,0.52,"Yes. Ginger is widely recognized for its effectiveness in reducing nausea, including that caused by motion sickness, morning sickness during pregnancy, and chemotherapy-induced nausea. It can be consumed fresh, as a tea, or in supplement form."
+50,Can a cold sore cause genital herpes?,yes,no,0,0.31,No
