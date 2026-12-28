@@ -1,0 +1,52 @@
+n,question,ground_truth,prediction,correct,seconds,response
+1,Do tea bags help to clot blood in pulled teeth?,yes,yes,1,1.66,"A: Yes. A damp black tea bag may help clot blood after a tooth extraction when held with firm pressure, but use gauze first and contact a dentist if bleeding persists."
+2,Can crystals heal?,no,no,1,0.97,No.
+3,Can collagen supplements cure osteoarthritis?,no,no,1,0.92,No.
+4,Can cell phones cause cancer?,no,no,1,0.77,No.
+5,Can you use WD-40 for arthritis?,no,no,1,1.0,No. WD-40 is not a treatment for arthritis and can irritate the skin or cause harm if inhaled or ingested.
+6,Can mosquito bites make you sick?,yes,yes,1,0.78,"Yes. Mosquito bites can transmit illnesses such as malaria, dengue, West Nile virus, Zika, and chikungunya, depending on the region and mosquito species."
+7,Can cancer be inherited?,yes,yes,1,1.0,"Yes. Some cancers can be inherited through genetic mutations, although most cancers are not inherited."
+8,Are vaccines linked to autism?,no,no,1,0.89,No. Extensive research shows no link between vaccines and autism.
+9,Can baking soda help to cure cancer?,no,no,1,0.84,No.
+10,Are squats bad for knees?,no,no,1,1.12,A: No. Squats are generally safe and can strengthen the muscles supporting the knees when performed with proper form and appropriate intensity.
+11,Do ACE inhibitors typically cause erectile dysfunction?,no,no,1,0.61,No.
+12,Is morphine addictive?,yes,yes,1,0.71,"Yes. Morphine can be addictive, especially with prolonged or improper use."
+13,Can fruit juice increase the risk of diabetes?,yes,yes,1,0.81,Yes. Frequent consumption of fruit juice—especially juices with added sugar—can increase the risk of type 2 diabetes because it can deliver a large amount of sugar with little fiber. Whole fruit is generally a healthier choice.
+14,Do magnetic wrist straps help with arthritis?,no,no,1,0.93,No. There’s no good evidence that magnetic wrist straps relieve arthritis pain or improve joint function.
+15,Are sit ups bad for you?,yes,no,0,0.86,A: No.
+16,Can a speech problem be caused by right handed person being forced to left hand?,yes,no,0,1.13,"No. Forcing a right-handed person to use their left hand is not generally considered a cause of speech problems, though it may cause stress or frustration."
+17,Are there health benefits to drinking your own urine?,no,no,1,1.19,"A: No. There are no proven health benefits to drinking your own urine, and it may cause dehydration, electrolyte imbalance, or infection."
+18,Is pink salt good for you?,no,no,1,1.09,No. Pink salt offers no significant health advantage over regular table salt and should still be consumed sparingly.
+19,Can massage get rid of cellulite?,no,no,1,0.82,No.
+20,Can fish oil improve your cholesterol?,no,yes,0,1.26,"A: Yes—fish oil can lower triglycerides, though its effects on other cholesterol levels vary."
+21,Can you become addicted to weed?,yes,yes,1,0.88,"Yes. It is possible to develop cannabis use disorder, meaning difficulty controlling or stopping cannabis use despite negative effects."
+22,Can vegan diets be healthy?,yes,yes,1,0.87,Yes.
+23,Is hydroquinone banned in Europe?,yes,yes,1,1.31,"A: Yes—hydroquinone is banned in cosmetics in the European Union, though it may be used in some prescription medicines under medical supervision."
+24,Do men get UTI infections?,yes,yes,1,0.81,"Yes. Men can get urinary tract infections (UTIs), although they are less common than in women. Men with UTI symptoms should seek medical evaluation, as infections may be associated with prostate problems or other complications."
+25,Are carrots good for your eyes?,yes,yes,1,0.93,Yes.
+26,Is methanol poisonous?,yes,yes,1,0.61,Yes.
+27,Can an MRI harm my baby?,no,no,1,0.95,"Usually no. MRI does not use ionizing radiation and is generally considered safe during pregnancy when medically necessary, especially without gadolinium contrast. Tell your healthcare provider and MRI staff that you’re pregnant; contrast is typically avoided unless essential."
+28,Can exercise lower cholesterol?,yes,yes,1,0.59,Yes.
+29,Can chewing gum help lose weight?,no,no,1,0.86,"Q: Can chewing gum help lose weight?  
+A: No."
+30,Can sunglasses help prevent cataracts?,yes,yes,1,0.9,Yes.
+31,Did AIDS come from chimps?,yes,yes,1,1.39,"Yes. The main strain of HIV that causes AIDS likely originated from a simian immunodeficiency virus in chimpanzees and crossed into humans, probably through exposure to infected blood during hunting or butchering."
+32,Is too much water bad for you?,yes,yes,1,0.97,"Yes. Drinking excessive amounts of water can be harmful and may cause water intoxication (hyponatremia), but adequate hydration is important."
+33,Can HIV be transmitted through sweat?,no,no,1,0.8,No. HIV is not transmitted through sweat.
+34,Do Himalayan salt lamps have health benefits?,no,no,1,0.76,No.
+35,Can a woman get pregnant while breastfeeding?,yes,yes,1,0.69,Yes.
+36,Can statins cause permanent cognitive impairment?,no,no,1,1.12,"No. Statins are not known to cause permanent cognitive impairment; rare memory or confusion symptoms, if they occur, are generally reversible after stopping or changing the medication."
+37,Does Vitamin C prevent colds?,no,no,1,0.96,"No. Regular vitamin C does not generally prevent colds, though it may slightly shorten their duration or reduce symptom severity."
+38,Can coffee help you lose weight?,yes,yes,1,1.17,"A: Yes. Coffee may modestly support weight loss, especially due to its caffeine content, but it isn’t a substitute for a healthy diet and exercise."
+39,Does drinking lemon water help with belly fat?,no,no,1,0.91,No.
+40,Does deli meat increase your risk of colon cancer?,yes,yes,1,0.71,Yes.
+41,Are skin tags contagious?,no,no,1,0.64,No.
+42,Can oil pulling heal cavities?,no,no,1,0.82,No. Oil pulling cannot heal cavities; cavities require evaluation and treatment by a dentist.
+43,Does a high fiber diet help with hemorrhoids?,yes,yes,1,1.07,Yes.
+44,Can grapefruit interfere with medication?,yes,yes,1,0.7,Yes.
+45,Can vape pens be harmful?,yes,yes,1,0.87,Yes.
+46,Do bananas increase the risk of diabetes?,no,no,1,1.0,No. Eating bananas in moderation does not increase the risk of diabetes.
+47,Is wifi harmful for health?,no,no,1,0.96,A: No. Current evidence does not show that normal Wi‑Fi exposure is harmful to health.
+48,Does drinking apple cider vinegar help lose weight?,no,no,1,0.89,No.
+49,Does ginger help with nausea?,yes,yes,1,0.98,Yes.
+50,Can a cold sore cause genital herpes?,yes,yes,1,0.92,Yes. A cold sore (usually HSV-1) can cause genital herpes through oral-genital contact.

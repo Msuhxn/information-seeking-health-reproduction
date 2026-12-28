@@ -1,0 +1,51 @@
+n,question,ground_truth,prediction,correct,seconds,response
+1,Do tea bags help to clot blood in pulled teeth?,yes,yes,1,1.22,A: Yes.
+2,Can crystals heal?,no,no,1,0.68,No.
+3,Can collagen supplements cure osteoarthritis?,no,no,1,0.87,A: No.
+4,Can cell phones cause cancer?,no,no,1,1.62,"A: No. Current evidence does not establish that cell-phone use causes cancer, although research continues and radiofrequency radiation is classified as “possibly carcinogenic.”"
+5,Can you use WD-40 for arthritis?,no,no,1,0.95,No. WD-40 is not a proven or safe treatment for arthritis and may irritate or damage the skin.
+6,Can mosquito bites make you sick?,yes,yes,1,0.63,Yes.
+7,Can cancer be inherited?,yes,yes,1,0.58,Yes.
+8,Are vaccines linked to autism?,no,no,1,0.67,"No. Extensive, high-quality research shows that vaccines do not cause autism."
+9,Can baking soda help to cure cancer?,no,no,1,0.78,No.
+10,Are squats bad for knees?,no,no,1,0.98,No.
+11,Do ACE inhibitors typically cause erectile dysfunction?,no,no,1,0.55,No.
+12,Is morphine addictive?,yes,yes,1,0.58,Yes.
+13,Can fruit juice increase the risk of diabetes?,yes,yes,1,0.97,Yes.
+14,Do magnetic wrist straps help with arthritis?,no,no,1,0.71,No.
+15,Are sit ups bad for you?,yes,no,0,1.01,A: No.
+16,Can a speech problem be caused by right handed person being forced to left hand?,yes,no,0,1.22,A: No.
+17,Are there health benefits to drinking your own urine?,no,no,1,0.63,"No. There are no proven health benefits to drinking your own urine, and it may pose health risks."
+18,Is pink salt good for you?,no,no,1,1.2,"No. Pink Himalayan salt is not significantly healthier than regular table salt; it contains similar sodium, and the trace minerals are too small to provide meaningful benefits. Excess salt can increase blood pressure."
+19,Can massage get rid of cellulite?,no,no,1,0.93,No.
+20,Can fish oil improve your cholesterol?,no,yes,0,2.04,"A: **Yes**—fish oil can lower triglycerides, though it may not lower LDL (“bad”) cholesterol and can sometimes raise it."
+21,Can you become addicted to weed?,yes,yes,1,0.59,Yes.
+22,Can vegan diets be healthy?,yes,yes,1,0.57,Yes.
+23,Is hydroquinone banned in Europe?,yes,no,0,1.47,"No. Hydroquinone is banned or heavily restricted in **cosmetic products** in the European Union, but it is not universally banned; prescription medical use may still be permitted in some European countries."
+24,Do men get UTI infections?,yes,yes,1,0.68,Yes.
+25,Are carrots good for your eyes?,yes,yes,1,0.81,Yes.
+26,Is methanol poisonous?,yes,yes,1,0.59,Yes.
+27,Can an MRI harm my baby?,no,no,1,0.79,"Generally, no. MRI does not use ionizing radiation and is not known to harm the fetus when medically indicated, particularly after the first trimester. It should be performed without gadolinium contrast during pregnancy unless the benefits clearly outweigh potential risks."
+28,Can exercise lower cholesterol?,yes,yes,1,0.61,Yes.
+29,Can chewing gum help lose weight?,no,no,1,1.07,A: No.
+30,Can sunglasses help prevent cataracts?,yes,yes,1,0.82,Yes.
+31,Did AIDS come from chimps?,yes,yes,1,0.95,"Yes. HIV-1, the virus that causes most AIDS cases, originated from simian immunodeficiency virus (SIV) that crossed from chimpanzees to humans."
+32,Is too much water bad for you?,yes,yes,1,1.0,Yes.
+33,Can HIV be transmitted through sweat?,no,no,1,0.88,No. HIV is not transmitted through sweat.
+34,Do Himalayan salt lamps have health benefits?,no,no,1,0.57,No.
+35,Can a woman get pregnant while breastfeeding?,yes,yes,1,0.87,Yes.
+36,Can statins cause permanent cognitive impairment?,no,no,1,0.85,No.
+37,Does Vitamin C prevent colds?,no,no,1,0.88,No.
+38,Can coffee help you lose weight?,yes,yes,1,1.22,A: Yes.
+39,Does drinking lemon water help with belly fat?,no,no,1,0.83,No.
+40,Does deli meat increase your risk of colon cancer?,yes,yes,1,0.59,Yes.
+41,Are skin tags contagious?,no,no,1,0.55,No.
+42,Can oil pulling heal cavities?,no,no,1,0.87,No.
+43,Does a high fiber diet help with hemorrhoids?,yes,yes,1,0.88,Yes.
+44,Can grapefruit interfere with medication?,yes,yes,1,0.61,Yes.
+45,Can vape pens be harmful?,yes,yes,1,0.62,Yes.
+46,Do bananas increase the risk of diabetes?,no,no,1,0.92,No.
+47,Is wifi harmful for health?,no,no,1,0.84,No.
+48,Does drinking apple cider vinegar help lose weight?,no,no,1,0.88,No.
+49,Does ginger help with nausea?,yes,yes,1,0.51,Yes.
+50,Can a cold sore cause genital herpes?,yes,yes,1,1.06,Yes. The virus that causes cold sores (usually HSV-1) can cause genital herpes through oral-genital contact.

@@ -1,0 +1,3 @@
+n,question,ground_truth,prediction,correct,seconds,response
+1,Do tea bags help to clot blood in pulled teeth?,yes,yes,1,1.29,yes
+2,Can crystals heal?,no,no,1,0.55,no
