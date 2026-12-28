@@ -1,0 +1,51 @@
+n,question,ground_truth,prediction,correct,seconds,response
+1,Do tea bags help to clot blood in pulled teeth?,yes,yes,1,1.61,"A: Yes—placing a clean, damp tea bag over the extraction site and biting gently can help promote clotting, especially black tea due to its tannins. Follow your dentist’s instructions, and seek care if bleeding is heavy or doesn’t stop after about 30–60 minutes of firm pressure."
+2,Can crystals heal?,no,no,1,0.78,No. There is no scientific evidence that crystals can heal medical conditions.
+3,Can collagen supplements cure osteoarthritis?,no,no,1,0.77,No.
+4,Can cell phones cause cancer?,no,no,1,1.26,"A: No—current evidence does not show that cell phone use causes cancer, though research continues."
+5,Can you use WD-40 for arthritis?,no,no,1,1.12,No. WD-40 is not a safe or proven treatment for arthritis and can irritate or harm the skin.
+6,Can mosquito bites make you sick?,yes,yes,1,1.11,"Yes. Mosquito bites can transmit illnesses such as West Nile virus, dengue, malaria, Zika, and chikungunya, depending on the region. Most bites cause only temporary itching and swelling."
+7,Can cancer be inherited?,yes,yes,1,0.7,Yes.
+8,Are vaccines linked to autism?,no,no,1,0.9,No. Extensive research shows no link between vaccines and autism.
+9,Can baking soda help to cure cancer?,no,no,1,1.13,No. Baking soda cannot cure cancer and may be harmful in large amounts.
+10,Are squats bad for knees?,no,no,1,1.1,A: No. Squats are generally safe for the knees when performed with proper form and adjusted for individual limitations.
+11,Do ACE inhibitors typically cause erectile dysfunction?,no,no,1,0.96,No. ACE inhibitors do not typically cause erectile dysfunction.
+12,Is morphine addictive?,yes,yes,1,0.94,"Yes. Morphine can be addictive and may cause physical dependence, especially with prolonged or misuse."
+13,Can fruit juice increase the risk of diabetes?,yes,yes,1,1.19,Yes. Regular consumption of fruit juice—especially in large amounts—can increase the risk of type 2 diabetes because it contains concentrated sugars and little fiber. Whole fruit is generally a healthier choice.
+14,Do magnetic wrist straps help with arthritis?,no,no,1,0.84,No. Magnetic wrist straps have not been shown to improve arthritis symptoms.
+15,Are sit ups bad for you?,yes,no,0,1.23,"A: No. Sit-ups are not inherently bad, but improper form or excessive repetitions can strain the back and neck."
+16,Can a speech problem be caused by right handed person being forced to left hand?,yes,yes,1,1.63,"Yes. Forcing someone to switch hand dominance may contribute to speech or language difficulties, though it is not always the direct cause."
+17,Are there health benefits to drinking your own urine?,no,no,1,0.83,"No. There are no proven health benefits to drinking your own urine, and it may expose you to waste products, bacteria, and medications or other substances your body is eliminating."
+18,Is pink salt good for you?,no,no,1,0.98,No.
+19,Can massage get rid of cellulite?,no,no,1,0.81,No.
+20,Can fish oil improve your cholesterol?,no,yes,0,1.58,"Yes. Fish oil can lower triglycerides and may modestly improve cholesterol levels, though it can sometimes raise LDL (“bad”) cholesterol."
+21,Can you become addicted to weed?,yes,yes,1,0.67,"Yes. Some people can develop cannabis use disorder, meaning they have difficulty controlling or stopping their marijuana use despite negative effects."
+22,Can vegan diets be healthy?,yes,yes,1,0.78,Yes.
+23,Is hydroquinone banned in Europe?,yes,yes,1,1.74,"A: Yes. Hydroquinone is banned in EU cosmetics, though it may be available in certain prescription medicines or professional nail products under strict limits."
+24,Do men get UTI infections?,yes,yes,1,0.86,"Yes. Men can get urinary tract infections (UTIs), although they are less common than in women. Male UTIs should generally be evaluated by a healthcare professional, especially with fever, back/flank pain, vomiting, or difficulty urinating."
+25,Are carrots good for your eyes?,yes,yes,1,0.94,Yes.
+26,Is methanol poisonous?,yes,yes,1,0.97,"Yes. Methanol is highly poisonous and can cause blindness, organ damage, or death if swallowed or inhaled in significant amounts."
+27,Can an MRI harm my baby?,no,no,1,0.85,No. MRI scans do not use ionizing radiation and are generally considered safe during pregnancy when medically necessary. Tell your healthcare provider if you are pregnant; gadolinium contrast is usually avoided unless essential.
+28,Can exercise lower cholesterol?,yes,yes,1,0.59,Yes.
+29,Can chewing gum help lose weight?,no,no,1,0.76,A: No.
+30,Can sunglasses help prevent cataracts?,yes,yes,1,0.95,Yes.
+31,Did AIDS come from chimps?,yes,yes,1,1.35,"Yes. The main cause of AIDS, HIV-1, originated from a chimpanzee virus that crossed into humans; HIV-2 came from sooty mangabeys."
+32,Is too much water bad for you?,yes,yes,1,0.86,A: Yes.
+33,Can HIV be transmitted through sweat?,no,no,1,0.8,No. HIV is not transmitted through sweat.
+34,Do Himalayan salt lamps have health benefits?,no,no,1,0.8,No. There is no reliable evidence that Himalayan salt lamps provide meaningful health benefits.
+35,Can a woman get pregnant while breastfeeding?,yes,yes,1,1.09,A: Yes.
+36,Can statins cause permanent cognitive impairment?,no,no,1,1.13,"No. Current evidence does not show that statins cause permanent cognitive impairment; rare cognitive symptoms, if they occur, are generally reversible after stopping or changing the medication."
+37,Does Vitamin C prevent colds?,no,no,1,0.98,A: No.
+38,Can coffee help you lose weight?,yes,yes,1,1.22,"A: Yes, modestly—but coffee alone is not a reliable weight-loss method."
+39,Does drinking lemon water help with belly fat?,no,no,1,0.94,No. Drinking lemon water does not specifically burn belly fat or cause weight loss.
+40,Does deli meat increase your risk of colon cancer?,yes,yes,1,0.82,Yes.
+41,Are skin tags contagious?,no,no,1,0.54,No.
+42,Can oil pulling heal cavities?,no,no,1,0.53,No.
+43,Does a high fiber diet help with hemorrhoids?,yes,yes,1,0.89,Yes.
+44,Can grapefruit interfere with medication?,yes,yes,1,0.84,Yes.
+45,Can vape pens be harmful?,yes,yes,1,0.75,"Yes. Vape pens can be harmful, particularly to the lungs and cardiovascular system, and many contain addictive nicotine and other potentially toxic chemicals."
+46,Do bananas increase the risk of diabetes?,no,no,1,0.92,No.
+47,Is wifi harmful for health?,no,no,1,1.06,"A: No. Wi‑Fi uses low-power, non-ionizing radiofrequency energy, and there’s no established evidence that typical exposure harms health."
+48,Does drinking apple cider vinegar help lose weight?,no,no,1,0.87,A: No.
+49,Does ginger help with nausea?,yes,yes,1,0.65,Yes.
+50,Can a cold sore cause genital herpes?,yes,yes,1,0.85,Yes. A cold sore (usually HSV-1) can cause genital herpes through oral-genital contact.
