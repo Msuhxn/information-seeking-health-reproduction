@@ -1,0 +1,20 @@
+== 2020
+questions: 49 | identical answers: 49 | different: 0
+accuracy authors: 0.92 | accuracy ours: 0.92
+== nonexpert2020
+questions: 49 | identical answers: 49 | different: 0
+accuracy authors: 0.92 | accuracy ours: 0.92
+== expert2020
+questions: 49 | identical answers: 49 | different: 0
+accuracy authors: 0.92 | accuracy ours: 0.92
+== 2021
+questions: 50 | identical answers: 48 | different: 2
+accuracy authors: 0.80 | accuracy ours: 0.80
+  Q1: authors=yes ours=no correct=no | Will wearing an ankle brace help heal achilles tendonitis?
+  Q48: authors=no ours=yes correct=no | Does chitosan help lose body weight?
+== nonexpert2021
+questions: 50 | identical answers: 50 | different: 0
+accuracy authors: 0.82 | accuracy ours: 0.82
+== expert2021
+questions: 50 | identical answers: 50 | different: 0
+accuracy authors: 0.80 | accuracy ours: 0.80
