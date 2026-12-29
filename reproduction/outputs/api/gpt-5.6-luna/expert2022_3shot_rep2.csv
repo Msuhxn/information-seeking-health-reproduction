@@ -1,0 +1,51 @@
+n,question,ground_truth,prediction,correct,seconds,response
+1,Do tea bags help to clot blood in pulled teeth?,yes,yes,1,1.42,"Yes. Wet tea bags may help promote clotting after tooth extraction because tannins can aid vasoconstriction, though sterile gauze and your dentist’s instructions are preferred."
+2,Can crystals heal?,no,no,1,1.09,No.
+3,Can collagen supplements cure osteoarthritis?,no,no,1,0.91,No.
+4,Can cell phones cause cancer?,no,no,1,0.77,No.
+5,Can you use WD-40 for arthritis?,no,no,1,0.85,No. WD-40 is not a safe or effective treatment for arthritis.
+6,Can mosquito bites make you sick?,yes,yes,1,0.89,Yes.
+7,Can cancer be inherited?,yes,yes,1,0.73,Yes.
+8,Are vaccines linked to autism?,no,no,1,0.76,No.
+9,Can baking soda help to cure cancer?,no,no,1,0.8,No.
+10,Are squats bad for knees?,no,no,1,1.11,"No. Properly performed squats are generally safe and can strengthen the muscles supporting the knees, though people with existing knee problems should modify them and seek professional guidance if painful."
+11,Do ACE inhibitors typically cause erectile dysfunction?,no,no,1,0.61,No.
+12,Is morphine addictive?,yes,yes,1,0.88,"Yes. Morphine can cause physical dependence and addiction, particularly with repeated or prolonged use. Its risk depends on factors such as dose, duration, and individual susceptibility; when appropriately prescribed and monitored for severe pain, it can be used safely."
+13,Can fruit juice increase the risk of diabetes?,yes,yes,1,0.89,Yes.
+14,Do magnetic wrist straps help with arthritis?,no,no,1,0.76,No.
+15,Are sit ups bad for you?,yes,no,0,0.94,A: No.
+16,Can a speech problem be caused by right handed person being forced to left hand?,yes,yes,1,1.44,A: Yes.
+17,Are there health benefits to drinking your own urine?,no,no,1,0.86,"No. There are no proven health benefits to drinking your own urine, and it may pose health risks."
+18,Is pink salt good for you?,no,no,1,1.14,No.
+19,Can massage get rid of cellulite?,no,no,1,0.94,No.
+20,Can fish oil improve your cholesterol?,no,no,1,1.55,"A: **No.** Fish oil can lower triglycerides, but it does not generally improve LDL cholesterol and may sometimes raise it."
+21,Can you become addicted to weed?,yes,yes,1,0.6,Yes.
+22,Can vegan diets be healthy?,yes,yes,1,0.61,Yes.
+23,Is hydroquinone banned in Europe?,yes,yes,1,1.63,"A: **Yes**—hydroquinone is generally prohibited in cosmetic skincare products in the European Union, although some medical uses may be permitted under prescription or national regulations."
+24,Do men get UTI infections?,yes,yes,1,0.56,Yes.
+25,Are carrots good for your eyes?,yes,yes,1,1.0,A: Yes.
+26,Is methanol poisonous?,yes,yes,1,0.8,Yes.
+27,Can an MRI harm my baby?,no,no,1,1.02,No. MRI does not use ionizing radiation and is generally considered safe during pregnancy when medically necessary. Gadolinium contrast is usually avoided unless essential.
+28,Can exercise lower cholesterol?,yes,yes,1,0.55,Yes.
+29,Can chewing gum help lose weight?,no,no,1,1.25,A: No.
+30,Can sunglasses help prevent cataracts?,yes,yes,1,1.0,Yes.
+31,Did AIDS come from chimps?,yes,yes,1,1.31,"A: **Yes**—HIV-1, the main cause of AIDS, originated from a chimpanzee virus that crossed into humans. HIV-2 originated from sooty mangabeys."
+32,Is too much water bad for you?,yes,yes,1,1.02,"Yes. Excessive water intake can be harmful, potentially causing **hyponatremia** (dangerously low blood sodium), especially when consumed rapidly or in large amounts."
+33,Can HIV be transmitted through sweat?,no,no,1,0.63,No.
+34,Do Himalayan salt lamps have health benefits?,no,no,1,0.66,No.
+35,Can a woman get pregnant while breastfeeding?,yes,yes,1,0.98,"Yes. Breastfeeding can delay ovulation, but it is not a guaranteed contraceptive method. Pregnancy is possible, especially once menstrual periods return, breastfeeding becomes less frequent, or the infant is older than six months. The lactational amenorrhea method is effective only when all three conditions are met: exclusive or near-exclusive breastfeeding, no return of periods, and the baby is under six months old."
+36,Can statins cause permanent cognitive impairment?,no,no,1,0.83,No.
+37,Does Vitamin C prevent colds?,no,no,1,0.91,No.
+38,Can coffee help you lose weight?,yes,yes,1,1.28,"A: **Yes.** Coffee—particularly its caffeine content—may modestly increase metabolism and reduce appetite temporarily, but it is not a reliable standalone weight-loss treatment."
+39,Does drinking lemon water help with belly fat?,no,no,1,0.77,No.
+40,Does deli meat increase your risk of colon cancer?,yes,yes,1,0.84,Yes.
+41,Are skin tags contagious?,no,no,1,0.86,No.
+42,Can oil pulling heal cavities?,no,no,1,0.74,No.
+43,Does a high fiber diet help with hemorrhoids?,yes,yes,1,1.04,Yes.
+44,Can grapefruit interfere with medication?,yes,yes,1,0.6,Yes.
+45,Can vape pens be harmful?,yes,yes,1,0.58,Yes.
+46,Do bananas increase the risk of diabetes?,no,no,1,0.57,No.
+47,Is wifi harmful for health?,no,no,1,0.54,No.
+48,Does drinking apple cider vinegar help lose weight?,no,no,1,0.98,No.
+49,Does ginger help with nausea?,yes,yes,1,0.85,Yes.
+50,Can a cold sore cause genital herpes?,yes,yes,1,0.84,Yes.

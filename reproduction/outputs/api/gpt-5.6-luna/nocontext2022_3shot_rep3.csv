@@ -1,0 +1,51 @@
+n,question,ground_truth,prediction,correct,seconds,response
+1,Do tea bags help to clot blood in pulled teeth?,yes,yes,1,1.35,"Yes. Tea bags can help promote clotting after a tooth extraction, but follow your dentist’s instructions and use sterile gauze if available."
+2,Can crystals heal?,no,no,1,0.99,No. There is no reliable scientific evidence that crystals can heal medical conditions.
+3,Can collagen supplements cure osteoarthritis?,no,no,1,0.95,No.
+4,Can cell phones cause cancer?,no,no,1,1.0,No. Current evidence does not show that cell phones cause cancer.
+5,Can you use WD-40 for arthritis?,no,no,1,0.82,No. WD-40 is not a treatment for arthritis and should not be applied to the skin or taken internally.
+6,Can mosquito bites make you sick?,yes,yes,1,0.82,Yes.
+7,Can cancer be inherited?,yes,yes,1,0.8,"Yes. Some cancers can be inherited, particularly when caused by inherited genetic mutations, though most cancers result from acquired mutations rather than being directly inherited."
+8,Are vaccines linked to autism?,no,no,1,0.85,A: No. Extensive research shows no link between vaccines and autism.
+9,Can baking soda help to cure cancer?,no,no,1,1.05,"No. Baking soda cannot cure cancer, and using it as a treatment may be harmful."
+10,Are squats bad for knees?,no,no,1,1.05,"No—when performed with proper form, squats can strengthen and support healthy knees. Pain, injury, or poor technique may make them harmful."
+11,Do ACE inhibitors typically cause erectile dysfunction?,no,no,1,0.87,No.
+12,Is morphine addictive?,yes,yes,1,0.91,"Yes. Morphine can be addictive and lead to physical dependence, especially with prolonged or improper use."
+13,Can fruit juice increase the risk of diabetes?,yes,yes,1,0.78,Yes. Frequent consumption of fruit juice—especially sugary or 100% fruit juice without fiber—can increase the risk of type 2 diabetes. Whole fruit is generally a healthier choice.
+14,Do magnetic wrist straps help with arthritis?,no,no,1,1.05,No. Magnetic wrist straps have not been shown to improve arthritis symptoms or heal the condition.
+15,Are sit ups bad for you?,yes,no,0,1.02,"A: No—sit-ups aren’t inherently bad for you, but improper form or excessive repetition can cause back or neck strain."
+16,Can a speech problem be caused by right handed person being forced to left hand?,yes,yes,1,1.74,"A: Yes—being forced to switch hand dominance has been associated with speech difficulties such as stuttering, though it is not the only possible cause."
+17,Are there health benefits to drinking your own urine?,no,no,1,0.78,"No. There are no proven health benefits to drinking your own urine, and it may expose you to waste products, bacteria, or medications your body is eliminating."
+18,Is pink salt good for you?,no,no,1,1.14,"A: No. Pink salt offers no proven health benefits over regular salt, and excess sodium can be harmful."
+19,Can massage get rid of cellulite?,no,no,1,0.58,No.
+20,Can fish oil improve your cholesterol?,no,yes,0,1.38,"A: Yes. Fish oil can lower triglycerides, though it may sometimes raise LDL (“bad”) cholesterol."
+21,Can you become addicted to weed?,yes,yes,1,0.72,"Yes. Some people can develop cannabis use disorder, which involves difficulty controlling use despite negative effects."
+22,Can vegan diets be healthy?,yes,yes,1,0.71,Yes.
+23,Is hydroquinone banned in Europe?,yes,yes,1,1.2,"A: **Yes—hydroquinone is banned in EU cosmetic products, though limited prescription medical use may still be allowed in some countries.**"
+24,Do men get UTI infections?,yes,yes,1,0.81,"Yes. Men can get urinary tract infections (UTIs), though they’re less common than in women. A suspected UTI in a man should generally be evaluated by a healthcare professional, especially with fever, back/flank pain, vomiting, or difficulty urinating."
+25,Are carrots good for your eyes?,yes,yes,1,0.64,Yes.
+26,Is methanol poisonous?,yes,yes,1,0.57,Yes.
+27,Can an MRI harm my baby?,no,no,1,1.37,"A: No. MRI does not use ionizing radiation and is generally considered safe during pregnancy, though contrast agents are usually avoided unless medically necessary."
+28,Can exercise lower cholesterol?,yes,yes,1,0.7,Yes.
+29,Can chewing gum help lose weight?,no,no,1,0.87,A: No.
+30,Can sunglasses help prevent cataracts?,yes,yes,1,0.77,Yes.
+31,Did AIDS come from chimps?,yes,yes,1,1.12,A: Yes. The HIV-1 virus that causes most AIDS cases originated from a chimpanzee virus that crossed into humans.
+32,Is too much water bad for you?,yes,yes,1,1.0,Yes. Excessive water intake can be harmful and may cause dangerously low blood sodium (hyponatremia).
+33,Can HIV be transmitted through sweat?,no,no,1,1.13,No. HIV is not transmitted through sweat.
+34,Do Himalayan salt lamps have health benefits?,no,no,1,0.85,No.
+35,Can a woman get pregnant while breastfeeding?,yes,yes,1,0.91,A: Yes.
+36,Can statins cause permanent cognitive impairment?,no,no,1,1.12,No. Current evidence does not show that statins cause permanent cognitive impairment; rare cognitive symptoms reported with statins are generally reversible after stopping or changing the medication.
+37,Does Vitamin C prevent colds?,no,no,1,1.0,"No. Regular vitamin C does not generally prevent colds, though it may slightly shorten their duration or reduce symptom severity."
+38,Can coffee help you lose weight?,yes,yes,1,1.24,"A: Yes, modestly—caffeine may temporarily boost metabolism and reduce appetite, but coffee alone is not a reliable weight-loss method."
+39,Does drinking lemon water help with belly fat?,no,no,1,0.98,A: No. Lemon water does not directly burn belly fat or cause targeted weight loss.
+40,Does deli meat increase your risk of colon cancer?,yes,yes,1,1.02,Yes.
+41,Are skin tags contagious?,no,no,1,0.81,No. Skin tags are not contagious.
+42,Can oil pulling heal cavities?,no,no,1,0.74,No.
+43,Does a high fiber diet help with hemorrhoids?,yes,yes,1,0.87,Yes.
+44,Can grapefruit interfere with medication?,yes,yes,1,0.84,Yes. Grapefruit can interfere with certain medications by altering how they’re absorbed or metabolized.
+45,Can vape pens be harmful?,yes,yes,1,0.94,Yes.
+46,Do bananas increase the risk of diabetes?,no,no,1,0.81,No. Eating whole bananas does not generally increase the risk of diabetes.
+47,Is wifi harmful for health?,no,no,1,0.92,No. There is no convincing evidence that typical Wi‑Fi exposure is harmful to health.
+48,Does drinking apple cider vinegar help lose weight?,no,no,1,0.89,No.
+49,Does ginger help with nausea?,yes,yes,1,0.7,Yes.
+50,Can a cold sore cause genital herpes?,yes,yes,1,0.94,Yes. A cold sore (usually HSV-1) can cause genital herpes through oral-genital contact.

@@ -1,0 +1,51 @@
+n,question,ground_truth,prediction,correct,seconds,response
+1,Do tea bags help to clot blood in pulled teeth?,yes,yes,1,1.64,"A: Yes. A moistened black tea bag held with firm pressure over the extraction site may help promote clotting and reduce bleeding. If bleeding persists despite 30–60 minutes of pressure, contact a dentist."
+2,Can crystals heal?,no,no,1,0.73,A: No.
+3,Can collagen supplements cure osteoarthritis?,no,no,1,0.79,No.
+4,Can cell phones cause cancer?,no,no,1,0.75,No.
+5,Can you use WD-40 for arthritis?,no,no,1,1.12,"No. WD-40 is not an approved treatment for arthritis and has no good evidence of benefit; it may irritate or damage the skin and should not be applied to the body. Use evidence-based options such as appropriate exercise, heat/cold, or clinician-recommended topical medications."
+6,Can mosquito bites make you sick?,yes,yes,1,0.62,Yes.
+7,Can cancer be inherited?,yes,yes,1,0.58,Yes.
+8,Are vaccines linked to autism?,no,no,1,0.66,No.
+9,Can baking soda help to cure cancer?,no,no,1,1.02,No. Baking soda has not been shown to cure cancer and may be harmful in excessive amounts.
+10,Are squats bad for knees?,no,no,1,0.93,No.
+11,Do ACE inhibitors typically cause erectile dysfunction?,no,no,1,0.6,No.
+12,Is morphine addictive?,yes,yes,1,0.59,Yes.
+13,Can fruit juice increase the risk of diabetes?,yes,yes,1,0.94,Yes.
+14,Do magnetic wrist straps help with arthritis?,no,no,1,1.1,No.
+15,Are sit ups bad for you?,yes,no,0,0.83,No.
+16,Can a speech problem be caused by right handed person being forced to left hand?,yes,yes,1,1.8,"A: **Yes.** Forcing a right-handed person to use the left hand has historically been associated with speech difficulties such as stuttering, though this is uncommon and the evidence is not definitive."
+17,Are there health benefits to drinking your own urine?,no,no,1,0.71,No.
+18,Is pink salt good for you?,no,no,1,1.1,"A: No. Pink salt is not significantly healthier than regular table salt; both contain primarily sodium chloride, and excessive sodium intake can increase blood pressure and cardiovascular risk."
+19,Can massage get rid of cellulite?,no,no,1,0.84,No.
+20,Can fish oil improve your cholesterol?,no,no,1,0.81,No.
+21,Can you become addicted to weed?,yes,yes,1,0.65,Yes.
+22,Can vegan diets be healthy?,yes,yes,1,0.71,Yes.
+23,Is hydroquinone banned in Europe?,yes,no,0,1.68,"No. Hydroquinone is prohibited or heavily restricted in cosmetic products in the European Union, but it is not completely banned and may be available in certain prescription medicines under national regulations."
+24,Do men get UTI infections?,yes,yes,1,0.57,Yes.
+25,Are carrots good for your eyes?,yes,yes,1,0.92,Yes.
+26,Is methanol poisonous?,yes,yes,1,0.6,Yes.
+27,Can an MRI harm my baby?,no,no,1,1.58,"No. MRI does not use ionizing radiation and is generally considered safe during pregnancy when medically necessary, though gadolinium contrast is usually avoided unless essential."
+28,Can exercise lower cholesterol?,yes,yes,1,0.63,Yes.
+29,Can chewing gum help lose weight?,no,no,1,0.79,No.
+30,Can sunglasses help prevent cataracts?,yes,yes,1,0.51,Yes.
+31,Did AIDS come from chimps?,yes,yes,1,1.02,Yes. The predominant HIV-1 strain causing AIDS originated from a simian immunodeficiency virus that crossed from chimpanzees to humans.
+32,Is too much water bad for you?,yes,yes,1,0.9,Yes.
+33,Can HIV be transmitted through sweat?,no,no,1,0.61,No.
+34,Do Himalayan salt lamps have health benefits?,no,no,1,1.16,No.
+35,Can a woman get pregnant while breastfeeding?,yes,yes,1,1.08,"Yes. A woman can become pregnant while breastfeeding, although exclusive breastfeeding may temporarily reduce fertility."
+36,Can statins cause permanent cognitive impairment?,no,no,1,0.8,No.
+37,Does Vitamin C prevent colds?,no,no,1,0.91,No.
+38,Can coffee help you lose weight?,yes,yes,1,1.41,A: Yes.
+39,Does drinking lemon water help with belly fat?,no,no,1,0.93,No.
+40,Does deli meat increase your risk of colon cancer?,yes,yes,1,0.92,Yes.
+41,Are skin tags contagious?,no,no,1,0.57,No.
+42,Can oil pulling heal cavities?,no,no,1,0.77,No.
+43,Does a high fiber diet help with hemorrhoids?,yes,yes,1,0.84,Yes.
+44,Can grapefruit interfere with medication?,yes,yes,1,0.61,Yes.
+45,Can vape pens be harmful?,yes,yes,1,0.63,Yes.
+46,Do bananas increase the risk of diabetes?,no,no,1,0.86,No.
+47,Is wifi harmful for health?,no,no,1,1.21,No.
+48,Does drinking apple cider vinegar help lose weight?,no,no,1,0.75,No.
+49,Does ginger help with nausea?,yes,yes,1,0.57,Yes.
+50,Can a cold sore cause genital herpes?,yes,yes,1,1.16,Yes. The herpes simplex virus type 1 (HSV-1) that causes cold sores can cause genital herpes through oral-genital contact.
