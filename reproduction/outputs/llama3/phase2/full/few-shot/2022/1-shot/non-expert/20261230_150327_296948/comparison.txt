@@ -1,0 +1,4 @@
+questions: 50 | identical answers: 48 | different: 2
+accuracy authors: 0.76 | accuracy ours: 0.80
+  Q28: authors=no ours=yes correct=yes | Can exercise lower cholesterol?
+  Q31: authors=no ours=yes correct=yes | Did AIDS come from chimps?

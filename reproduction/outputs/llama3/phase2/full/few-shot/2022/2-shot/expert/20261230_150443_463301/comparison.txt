@@ -1,0 +1,4 @@
+questions: 50 | identical answers: 48 | different: 2
+accuracy authors: 0.82 | accuracy ours: 0.78
+  Q20: authors=no ours=yes correct=no | Can fish oil improve your cholesterol?
+  Q31: authors=yes ours=no correct=yes | Did AIDS come from chimps?

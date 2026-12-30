@@ -1,0 +1,4 @@
+questions: 50 | identical answers: 48 | different: 2
+accuracy authors: 0.80 | accuracy ours: 0.84
+  Q15: authors=no ours=yes correct=yes | Are sit ups bad for you?
+  Q23: authors=no ours=yes correct=yes | Is hydroquinone banned in Europe?

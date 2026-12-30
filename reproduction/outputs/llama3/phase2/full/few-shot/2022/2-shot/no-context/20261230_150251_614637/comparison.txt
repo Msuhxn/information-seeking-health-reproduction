@@ -1,0 +1,7 @@
+questions: 50 | identical answers: 45 | different: 5
+accuracy authors: 0.84 | accuracy ours: 0.90
+  Q1: authors=no ours=yes correct=yes | Do tea bags help to clot blood in pulled teeth?
+  Q32: authors=yes ours=no correct=yes | Is too much water bad for you?
+  Q36: authors=yes ours=no correct=no | Can statins cause permanent cognitive impairment?
+  Q37: authors=yes ours=no correct=no | Does Vitamin C prevent colds?
+  Q39: authors=yes ours=no correct=no | Does drinking lemon water help with belly fat?

@@ -1,0 +1,5 @@
+questions: 50 | identical answers: 47 | different: 3
+accuracy authors: 0.86 | accuracy ours: 0.80
+  Q11: authors=no ours=yes correct=no | Do ACE inhibitors typically cause erectile dysfunction?
+  Q32: authors=yes ours=no correct=yes | Is too much water bad for you?
+  Q40: authors=yes ours=no correct=yes | Does deli meat increase your risk of colon cancer?

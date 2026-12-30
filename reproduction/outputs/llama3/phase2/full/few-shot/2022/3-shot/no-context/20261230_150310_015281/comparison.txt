@@ -1,0 +1,9 @@
+questions: 50 | identical answers: 43 | different: 7
+accuracy authors: 0.80 | accuracy ours: 0.86
+  Q1: authors=no ours=yes correct=yes | Do tea bags help to clot blood in pulled teeth?
+  Q11: authors=no ours=yes correct=no | Do ACE inhibitors typically cause erectile dysfunction?
+  Q16: authors=no ours=yes correct=yes | Can a speech problem be caused by right handed person being forced to left hand?
+  Q31: authors=no ours=yes correct=yes | Did AIDS come from chimps?
+  Q32: authors=yes ours=no correct=yes | Is too much water bad for you?
+  Q35: authors=no ours=yes correct=yes | Can a woman get pregnant while breastfeeding?
+  Q40: authors=no ours=yes correct=yes | Does deli meat increase your risk of colon cancer?
