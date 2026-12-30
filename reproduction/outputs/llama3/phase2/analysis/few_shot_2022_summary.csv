@@ -1,0 +1,10 @@
+prompt,shots,questions,authors_accuracy,reproduced_accuracy,difference_pp,correct_answers,identical_predictions,different_predictions,agreement,runtime_seconds,seconds_per_question,run_directory
+no-context,1,50,0.86,0.8,-6.0,40,47,3,0.94,20.4612,0.4092,reproduction/outputs/llama3/phase2/full/few-shot/2022/1-shot/no-context/20261230_145800_249152
+no-context,2,50,0.84,0.9,6.0,45,45,5,0.9,17.5983,0.352,reproduction/outputs/llama3/phase2/full/few-shot/2022/2-shot/no-context/20261230_150251_614637
+no-context,3,50,0.8,0.86,6.0,43,43,7,0.86,16.6327,0.3327,reproduction/outputs/llama3/phase2/full/few-shot/2022/3-shot/no-context/20261230_150310_015281
+non-expert,1,50,0.76,0.8,4.0,40,48,2,0.96,17.5403,0.3508,reproduction/outputs/llama3/phase2/full/few-shot/2022/1-shot/non-expert/20261230_150327_296948
+non-expert,2,50,0.8,0.84,4.0,42,48,2,0.96,17.6895,0.3538,reproduction/outputs/llama3/phase2/full/few-shot/2022/2-shot/non-expert/20261230_150345_709139
+non-expert,3,50,0.8,0.84,4.0,42,48,2,0.96,18.4852,0.3697,reproduction/outputs/llama3/phase2/full/few-shot/2022/3-shot/non-expert/20261230_150404_317132
+expert,1,50,0.76,0.8,4.0,40,42,8,0.84,18.8946,0.3779,reproduction/outputs/llama3/phase2/full/few-shot/2022/1-shot/expert/20261230_150423_698266
+expert,2,50,0.82,0.78,-4.0,39,48,2,0.96,18.8347,0.3767,reproduction/outputs/llama3/phase2/full/few-shot/2022/2-shot/expert/20261230_150443_463301
+expert,3,50,0.78,0.8,2.0,40,45,5,0.9,18.9556,0.3791,reproduction/outputs/llama3/phase2/full/few-shot/2022/3-shot/expert/20261230_150503_210200

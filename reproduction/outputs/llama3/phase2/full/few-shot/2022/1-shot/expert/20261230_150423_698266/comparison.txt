@@ -1,0 +1,10 @@
+questions: 50 | identical answers: 42 | different: 8
+accuracy authors: 0.76 | accuracy ours: 0.80
+  Q10: authors=yes ours=no correct=no | Are squats bad for knees?
+  Q11: authors=yes ours=no correct=no | Do ACE inhibitors typically cause erectile dysfunction?
+  Q16: authors=yes ours=no correct=yes | Can a speech problem be caused by right handed person being forced to left hand?
+  Q21: authors=no ours=yes correct=yes | Can you become addicted to weed?
+  Q23: authors=yes ours=no correct=yes | Is hydroquinone banned in Europe?
+  Q36: authors=yes ours=no correct=no | Can statins cause permanent cognitive impairment?
+  Q43: authors=no ours=yes correct=yes | Does a high fiber diet help with hemorrhoids?
+  Q50: authors=yes ours=no correct=yes | Can a cold sore cause genital herpes?

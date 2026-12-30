@@ -1,0 +1,3 @@
+questions: 50 | identical answers: 49 | different: 1
+accuracy authors: 0.70 | accuracy ours: 0.68
+  Q30: authors=no ours=yes correct=no | Is the Hoxsey treatment a good cure for cancer?

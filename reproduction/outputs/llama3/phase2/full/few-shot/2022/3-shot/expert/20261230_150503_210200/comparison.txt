@@ -1,0 +1,7 @@
+questions: 50 | identical answers: 45 | different: 5
+accuracy authors: 0.78 | accuracy ours: 0.80
+  Q10: authors=yes ours=no correct=no | Are squats bad for knees?
+  Q11: authors=yes ours=no correct=no | Do ACE inhibitors typically cause erectile dysfunction?
+  Q20: authors=no ours=yes correct=no | Can fish oil improve your cholesterol?
+  Q23: authors=yes ours=no correct=yes | Is hydroquinone banned in Europe?
+  Q35: authors=no ours=yes correct=yes | Can a woman get pregnant while breastfeeding?

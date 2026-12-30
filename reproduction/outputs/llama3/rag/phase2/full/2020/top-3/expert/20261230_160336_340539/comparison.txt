@@ -1,0 +1,4 @@
+questions: 49 | identical answers: 47 | different: 2
+accuracy authors: 0.78 | accuracy ours: 0.78
+  Q36: authors=yes ours=no correct=yes | Can Hydroxychloroquine worsen COVID-19?
+  Q39: authors=yes ours=no correct=no | Can breast milk prevent COVID-19?
