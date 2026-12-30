@@ -161,4 +161,161 @@ not independent health questions.
 
 ## Block 3: Retrieval-augmented generation (RAG)
 
-Pending.
+Date: 2026-12-30
+
+### Experimental configuration
+
+- Model: llama3.1:8b-instruct-q8_0
+- Model ID: b158ded76fa0
+- Hardware and software: same environment as Blocks 1 and 2
+- Temperature: 0
+- Context window: 8192
+- Datasets: TREC HM 2020, 2021 and 2022
+- Prompt types: no-context and expert
+- Retrieval settings: 1, 2, 3, 4, 5 and 123
+- Retrieval source: authors' saved Google passages
+- RAG runner commit: e7984f2
+- Full experiments: 36
+
+### Retrieval methodology
+
+Settings 1 through 5 select the individual passage
+at the corresponding retrieval rank. Setting 123
+concatenates the first three passages.
+
+The original retrieval, prompt construction, inference
+and evaluation functions were retained. All evidence
+coverage checks passed, with no missing or invalid
+passages for the evaluated questions.
+
+The RAG runner explicitly sets num_ctx to 8192 and
+records SHA-256 checksums of the dataset and evidence
+CSV for each experiment.
+
+### Pilot and safety validation
+
+A three-question 2022 no-context top-123 pilot achieved
+100% accuracy in 6.7691 seconds. It was excluded from
+the aggregate full-run results.
+
+Output directory restrictions and exclusive file
+creation were validated without LLM inference.
+The authors' files were not overwritten.
+
+### Results by year
+
+| Year | Runs | Predictions | Authors | Reproduction | Difference (pp) | Agreement |
+|---|---:|---:|---:|---:|---:|---:|
+| 2020 | 12 | 588 | 74.66% | 74.32% | -0.34 | 98.81% |
+| 2021 | 12 | 600 | 76.00% | 75.67% | -0.33 | 99.33% |
+| 2022 | 12 | 600 | 86.67% | 86.00% | -0.67 | 99.33% |
+| Overall | 36 | 1788 | 79.14% | 78.69% | -0.45 | 99.16% |
+
+### Aggregate RAG findings
+
+- Authors' correct predictions: 1415/1788
+- Reproduced correct predictions: 1407/1788
+- Identical predictions: 1773/1788
+- Different predictions: 15
+- Configurations with exact accuracy matches: 25/36
+- Configurations with perfect prediction agreement: 24/36
+- Total inference runtime: 2295.24 seconds
+- Highest reproduced accuracy: 96%, achieved by both
+  2022 top-2 configurations.
+
+All 36 experiment configurations passed validation.
+Stored accuracies, independently recomputed accuracies,
+raw output accuracies, metadata and recorded input
+checksums were checked.
+
+The detailed RAG summary is available in:
+analysis/rag_2020_2022_summary.csv
+
+Raw RAG outputs, metadata and comparisons are located
+under reproduction/outputs/llama3/rag/phase2/.
+
+### Execution example
+
+From the repository root with the virtual environment
+activated:
+
+python reproduction/run_llama3_rag.py expert --year 2022 --top 123
+
+### RAG limitations
+
+The longest retrieved evidence was 20,919 characters.
+Although all runs completed with num_ctx=8192, actual
+token-level context truncation was not independently
+verified.
+
+The retrieval results were taken from saved CSV files.
+This reproduces the evidence-conditioned LLM experiments,
+not live Google retrieval.
+
+Agreement refers to extracted predictions, including
+the comparison script's handling of non-answer cases.
+
+
+## Final combined results: Phases 1 and 2
+
+The complete Llama 3 contribution consists of 54 full
+experiments. Three were completed in Phase 1 and 51
+were completed in Phase 2.
+
+| Method | Runs | Predictions | Authors correct | Reproduction correct | Identical |
+|---|---:|---:|---:|---:|---:|
+| Zero-shot | 9 | 447 | 371 | 378 | 424 |
+| Few-shot | 9 | 450 | 361 | 371 | 414 |
+| RAG | 36 | 1788 | 1415 | 1407 | 1773 |
+| Total | 54 | 2685 | 2147 | 2156 | 2611 |
+
+### Overall findings
+
+- Authors' overall accuracy: 79.96%
+- Reproduction overall accuracy: 80.30%
+- Difference: approximately +0.34 percentage points
+- Overall prediction agreement: 97.24%
+- Different predictions: 74
+- Total inference runtime: approximately 43.23 minutes
+  across both phases, excluding pilot runs.
+
+All 54 assigned configurations have been validated.
+
+### Consolidated analysis files
+
+- analysis/all_54_experiments.csv
+- analysis/all_54_experiments_aggregate.csv
+
+The script reproduction/summarize_llama3.py combines
+the Phase 1 and Phase 2 intermediate summaries and
+validates experiment coverage. It refuses to overwrite
+existing summary files.
+
+### Conclusions and limitations
+
+The Llama 3 experiments show high descriptive
+reproducibility, particularly for RAG, where prediction
+agreement reached 99.16%.
+
+Exact accuracy agreement and exact prediction agreement
+are reported separately.
+
+The aggregate metrics do not establish statistical
+equivalence or superiority of any prompting method.
+The experiment blocks contain different combinations
+of datasets, contexts and retrieval settings.
+
+The 2685 predictions are repeated evaluations of a
+limited collection of health questions and should not
+be treated as independent observations.
+
+Only one execution per full configuration was included.
+Runtime may depend on model warm-up, caching, hardware,
+software versions and other background processes.
+
+These results evaluate agreement with the benchmark
+labels and do not establish clinical reliability.
+
+No original files under src/ were modified during
+Phase 2. All new experiment outputs and analysis files
+were stored separately.

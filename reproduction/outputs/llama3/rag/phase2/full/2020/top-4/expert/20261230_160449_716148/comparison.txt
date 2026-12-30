@@ -1,0 +1,3 @@
+questions: 49 | identical answers: 48 | different: 1
+accuracy authors: 0.71 | accuracy ours: 0.69
+  Q20: authors=no ours=yes correct=no | Can black seed oil treat COVID-19?

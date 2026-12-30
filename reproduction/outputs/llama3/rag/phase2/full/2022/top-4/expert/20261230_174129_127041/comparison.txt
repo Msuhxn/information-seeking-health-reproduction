@@ -1,0 +1,3 @@
+questions: 50 | identical answers: 49 | different: 1
+accuracy authors: 0.86 | accuracy ours: 0.84
+  Q47: authors=no ours=NONE correct=no | Is wifi harmful for health?

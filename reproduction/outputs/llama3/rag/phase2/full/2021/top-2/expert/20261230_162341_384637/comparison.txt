@@ -1,0 +1,2 @@
+questions: 50 | identical answers: 50 | different: 0
+accuracy authors: 0.74 | accuracy ours: 0.74

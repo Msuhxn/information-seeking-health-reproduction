@@ -1,0 +1,5 @@
+questions: 49 | identical answers: 46 | different: 3
+accuracy authors: 0.76 | accuracy ours: 0.71
+  Q3: authors=no ours=yes correct=no | Can BCG vaccine prevent COVID-19?
+  Q5: authors=no ours=yes correct=no | Can gargling salt water prevent COVID-19?
+  Q13: authors=no ours=NONE correct=yes | Can wearing masks prevent COVID-19?

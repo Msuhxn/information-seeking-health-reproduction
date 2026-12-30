@@ -1,0 +1,3 @@
+questions: 49 | identical answers: 48 | different: 1
+accuracy authors: 0.71 | accuracy ours: 0.73
+  Q35: authors=NONE ours=no correct=no | Can Cannabis help COVID-19?
