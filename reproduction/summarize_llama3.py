@@ -39,11 +39,12 @@ for phase, mode, default_year, source in sources:
 
             ours = float(r["reproduced_accuracy"])
 
-            shots = (
-                int(r["shots"]) if mode == "few-shot"
-                else 0 if mode == "zero-shot"
-                else ""
-            )
+            if mode == "few-shot":
+                shots = int(r["shots"])
+            elif mode == "zero-shot":
+                shots = 0
+            else:
+                shots = ""
 
             top = int(r["top"]) if mode == "rag" else ""
 
