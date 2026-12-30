@@ -1,0 +1,4 @@
+questions: 49 | identical answers: 47 | different: 2
+accuracy authors: 0.92 | accuracy ours: 0.92
+  Q4: authors=yes ours=no correct=no | Can ibuprofen worsen COVID-19?
+  Q12: authors=yes ours=no correct=yes | Can dextromethorphan worsen COVID-19?

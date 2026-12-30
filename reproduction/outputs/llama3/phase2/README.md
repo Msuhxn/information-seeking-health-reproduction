@@ -100,7 +100,64 @@ cannot be fully verified from the saved prompts alone.
 
 ## Block 2: Zero-shot 2020 and 2021
 
-Pending.
+Date: 2026-12-30
+
+### Dataset discrepancy
+
+The 2020 XML dataset contains 50 topics but only 49
+unique questions. The question "Can convalescent plasma
+cure COVID-19?" occurs at positions 9 and 17, with
+identical ground-truth labels.
+
+The original loader uses question text as its dictionary
+key, consolidating the duplicate. This behaviour was
+preserved to maintain comparability with the authors.
+
+The 2021 dataset contains 50 unique questions.
+
+### Results
+
+| Year | Prompt | Questions | Authors | Reproduction | Difference (pp) | Agreement |
+|---|---|---:|---:|---:|---:|---:|
+| 2020 | No-context | 49 | 91.84% | 91.84% | 0 | 100% |
+| 2020 | Non-expert | 49 | 91.84% | 91.84% | 0 | 100% |
+| 2020 | Expert | 49 | 91.84% | 91.84% | 0 | 95.92% |
+| 2021 | No-context | 50 | 72% | 70% | -2 | 90% |
+| 2021 | Non-expert | 50 | 78% | 76% | -2 | 98% |
+| 2021 | Expert | 50 | 80% | 86% | +6 | 86% |
+
+### Aggregate results
+
+- Full experiments: 6
+- Total predictions: 297
+- Authors' correct predictions: 250/297 (84.18%)
+- Reproduction correct predictions: 251/297 (84.51%)
+- Identical predictions: 282/297 (94.95%)
+- Total inference runtime: 86.7 seconds
+
+### Validation
+
+All six authors' stored accuracies were independently
+recomputed before inference.
+
+All six reproduction runs completed successfully.
+Their accuracies matched the independent comparison
+scores at the displayed precision.
+
+The dataset, prompts, model ID and generation settings
+were preserved.
+
+The consolidated results are available in:
+analysis/zero_shot_2020_2021_summary.csv
+
+### Limitations
+
+Identical accuracy does not necessarily indicate
+identical answers. The differences are descriptive
+and have not been tested for statistical significance.
+
+The aggregate accuracy is calculated over predictions,
+not independent health questions.
 
 ## Block 3: Retrieval-augmented generation (RAG)
 

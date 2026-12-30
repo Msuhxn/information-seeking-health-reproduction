@@ -1,0 +1,7 @@
+year,prompt,questions,authors_accuracy,reproduced_accuracy,difference_pp,authors_correct,reproduced_correct,identical_predictions,different_predictions,agreement,runtime_seconds,seconds_per_question,run_directory
+2020,no-context,49,0.9183673469387755,0.9183673469387755,0.0,45,45,49,0,1.0,16.38,0.3343,reproduction/outputs/llama3/phase2/full/zero-shot/2020/0-shot/no-context/20261230_152442_848889
+2020,non-expert,49,0.9183673469387755,0.9183673469387755,0.0,45,45,49,0,1.0,12.6796,0.2588,reproduction/outputs/llama3/phase2/full/zero-shot/2020/0-shot/non-expert/20261230_152737_939115
+2020,expert,49,0.9183673469387755,0.9183673469387755,0.0,45,45,47,2,0.9591836734693877,13.6491,0.2786,reproduction/outputs/llama3/phase2/full/zero-shot/2020/0-shot/expert/20261230_152751_511516
+2021,no-context,50,0.72,0.7,-2.0,36,35,45,5,0.9,14.4126,0.2883,reproduction/outputs/llama3/phase2/full/zero-shot/2021/0-shot/no-context/20261230_152806_002480
+2021,non-expert,50,0.78,0.76,-2.0,39,38,49,1,0.98,14.6971,0.2939,reproduction/outputs/llama3/phase2/full/zero-shot/2021/0-shot/non-expert/20261230_152821_500318
+2021,expert,50,0.8,0.86,6.0,40,43,43,7,0.86,14.8773,0.2975,reproduction/outputs/llama3/phase2/full/zero-shot/2021/0-shot/expert/20261230_152837_268395

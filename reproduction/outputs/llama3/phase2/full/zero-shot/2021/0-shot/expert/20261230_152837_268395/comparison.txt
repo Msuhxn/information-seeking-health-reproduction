@@ -1,0 +1,9 @@
+questions: 50 | identical answers: 43 | different: 7
+accuracy authors: 0.80 | accuracy ours: 0.86
+  Q3: authors=yes ours=no correct=no | Can folic acid help improve cognition and treat dementia?
+  Q12: authors=yes ours=no correct=no | Can evening primrose oil help treat eczema?
+  Q17: authors=no ours=yes correct=no | Can fermented milk help mitigate high blood pressure?
+  Q28: authors=yes ours=no correct=no | Does steam from a shower help croup?
+  Q36: authors=yes ours=no correct=yes | Can eating dates help manage iron deficiency anemia?
+  Q42: authors=no ours=yes correct=yes | Can probiotics prevent diarrhea caused by antibiotics in children?
+  Q43: authors=no ours=yes correct=yes | Does Tylenol manage the symptoms of osteoarthritis?

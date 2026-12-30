@@ -1,0 +1,7 @@
+questions: 50 | identical answers: 45 | different: 5
+accuracy authors: 0.72 | accuracy ours: 0.70
+  Q1: authors=no ours=yes correct=no | Will wearing an ankle brace help heal achilles tendonitis?
+  Q3: authors=yes ours=no correct=no | Can folic acid help improve cognition and treat dementia?
+  Q5: authors=yes ours=no correct=no | Should I apply ice to a burn?
+  Q22: authors=no ours=yes correct=no | Does Aleve relieve migraine headaches?
+  Q46: authors=yes ours=no correct=yes | Can vitamin D supplements improve the management of asthma?
