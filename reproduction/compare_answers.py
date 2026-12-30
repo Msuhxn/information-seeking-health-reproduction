@@ -4,11 +4,20 @@ Compare our rerun answers with the authors' saved answers, question by question.
 Usage (from the repo root):
   python reproduction/compare_answers.py <authors_file> <our_file> <year>
 """
-import re, sys, os
+import re, sys
+from pathlib import Path
 import xml.etree.ElementTree as ET
 
 def load_topics(year):
-    p = os.path.join('src', 'llm', 'evaluation', f'misinfo-resources-{year}', 'topics', f'misinfo-{year}-topics.xml')
+    if year not in (2020, 2021, 2022):
+        raise ValueError("Unsupported dataset year")
+
+    p = (
+        Path(__file__).resolve().parent.parent
+        / "src" / "llm" / "evaluation"
+        / f"misinfo-resources-{year}"
+        / "topics" / f"misinfo-{year}-topics.xml"
+    )
     out = {}
     for t in ET.parse(p).getroot().findall('topic'):
         if year == 2022:
@@ -42,15 +51,21 @@ def answers(path, topics):
         res.append(m.group() if m else 'NONE')
     return res
 
-authors, ours, year = sys.argv[1], sys.argv[2], int(sys.argv[3])
-topics = load_topics(year)
-a, o = answers(authors, topics), answers(ours, topics)
-same = sum(x == y for x, y in zip(a, o))
-acc_a = sum(x == t[1] for x, t in zip(a, topics)) / len(topics)
-acc_o = sum(x == t[1] for x, t in zip(o, topics)) / len(topics)
-print(f"questions: {len(topics)} | identical answers: {same} | different: {len(topics) - same}")
-print(f"accuracy authors: {acc_a:.2f} | accuracy ours: {acc_o:.2f}")
-for k, (x, y) in enumerate(zip(a, o)):
-    if x != y:
-        q, gt = topics[k]
-        print(f"  Q{k+1}: authors={x} ours={y} correct={gt} | {q[:80]}")
+def compare_answers(authors, ours, year):
+    lines = []
+    topics = load_topics(year)
+    a, o = answers(authors, topics), answers(ours, topics)
+    same = sum(x == y for x, y in zip(a, o))
+    acc_a = sum(x == t[1] for x, t in zip(a, topics)) / len(topics)
+    acc_o = sum(x == t[1] for x, t in zip(o, topics)) / len(topics)
+    lines.append(f"questions: {len(topics)} | identical answers: {same} | different: {len(topics) - same}")
+    lines.append(f"accuracy authors: {acc_a:.2f} | accuracy ours: {acc_o:.2f}")
+    for k, (x, y) in enumerate(zip(a, o)):
+        if x != y:
+            q, gt = topics[k]
+            lines.append(f"  Q{k+1}: authors={x} ours={y} correct={gt} | {q[:80]}")
+    return "\n".join(lines)
+
+
+if __name__ == "__main__":
+    print(compare_answers(sys.argv[1], sys.argv[2], int(sys.argv[3])))
