@@ -37,6 +37,8 @@ def load_context(context: str) -> str:
     if context:
         context_file = CONTEXT_DIR / f"{context}.txt"
 
+        
+
         with open(context_file, "r", encoding="utf-8") as f:
             context = f.read()
 

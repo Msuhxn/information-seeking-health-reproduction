@@ -36,6 +36,7 @@ successfully reproduced.
 | Metric | No-context | Non-expert | Expert |
 |---|---:|---:|---:|
 | Exact response agreement | 82% | 80% | 100% |
+
 | Prediction agreement | 100% | 100% | 100% |
 | Correctness agreement | 100% | 100% | 100% |
 | Invalid responses (original) | 10 | 4 | 0 |
